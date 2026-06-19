@@ -458,11 +458,11 @@ function CTA() {
 
         <div className="mt-16 grid sm:grid-cols-3 gap-4 text-left">
           {[
-            { i: Phone, t: "Call us", v: "Mauritius support line" },
-            { i: Mail,  t: "Email",   v: "Project enquiries" },
-            { i: MapPin,t: "Visit",   v: "Based in Mauritius" },
-          ].map(({ i: Icon, t, v }) => (
-            <div key={t} className="glass rounded-2xl p-5 flex items-center gap-4">
+            { i: Phone, t: "Call us", v: "+230 5969 1999", href: "tel:+23059691999" },
+            { i: Mail,  t: "Email",   v: "info@cybersolutiononline.com", href: "mailto:info@cybersolutiononline.com" },
+            { i: MapPin,t: "Visit",   v: "Based in Mauritius", href: "https://www.cybersolutiononline.com/contact-us/" },
+          ].map(({ i: Icon, t, v, href }) => (
+            <a key={t} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noreferrer" className="glass rounded-2xl p-5 flex items-center gap-4 hover:bg-white/[0.06] transition">
               <div className="size-11 rounded-xl glass-strong grid place-items-center shrink-0">
                 <Icon className="size-5 text-accent" />
               </div>
@@ -470,7 +470,7 @@ function CTA() {
                 <div className="text-sm font-semibold">{t}</div>
                 <div className="text-xs text-muted-foreground truncate">{v}</div>
               </div>
-            </div>
+            </a>
           ))}
         </div>
       </div>
