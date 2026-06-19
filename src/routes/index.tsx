@@ -9,6 +9,7 @@ import heroImg from "@/assets/hero-tech.jpg";
 import cctvImg from "@/assets/float-cctv.png";
 import routerImg from "@/assets/float-router.png";
 import cloudImg from "@/assets/float-cloud.png";
+import csLogo from "@/assets/cs-logo.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -107,15 +108,16 @@ function Nav() {
     <header className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${scrolled ? "py-3" : "py-5"}`}>
       <div className={`mx-auto max-w-7xl px-4 sm:px-6 transition-all duration-500 ${scrolled ? "" : ""}`}>
         <div className={`flex items-center justify-between rounded-2xl px-4 sm:px-6 py-3 transition-all duration-500 ${scrolled ? "glass-strong shadow-card" : "glass"}`}>
-          <a href="#top" className="flex items-center gap-2 group">
-            <div className="relative">
-              <div className="size-9 rounded-xl bg-gradient-brand grid place-items-center shadow-cyan">
-                <ShieldCheck className="size-5 text-[color:var(--cyber-deep)]" strokeWidth={2.5} />
-              </div>
-            </div>
+          <a href="#top" className="flex items-center gap-3 group">
+            <img
+              src={csLogo.url}
+              alt="Cybersolutiononline Eshop Ltd logo"
+              width={48} height={48}
+              className="h-10 w-auto rounded-md bg-white/95 p-1 shadow-cyan"
+            />
             <div className="leading-tight">
-              <div className="font-display font-bold text-sm sm:text-base">Cyber Solution</div>
-              <div className="text-[10px] uppercase tracking-[0.18em] text-accent">Online</div>
+              <div className="font-display font-bold text-sm sm:text-base">Cybersolutiononline Eshop Ltd</div>
+              <div className="text-[10px] uppercase tracking-[0.18em] text-accent">The power of innovation</div>
             </div>
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
@@ -178,7 +180,7 @@ function Hero() {
             className="text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] mb-6"
             style={{ transform: `translate3d(0, ${y * -0.05}px, 0)` }}
           >
-            <span className="text-gradient animate-gradient-shift bg-gradient-brand bg-clip-text text-transparent">
+            <span className="text-[#FACC15] drop-shadow-[0_2px_12px_rgba(250,204,21,0.35)]">
               Powering the Future
             </span>
             <br />
@@ -273,7 +275,7 @@ function Services() {
         <div className="max-w-2xl mb-16">
           <div className="text-xs uppercase tracking-[0.25em] text-accent mb-3">What we deliver</div>
           <h2 className="text-3xl sm:text-5xl font-bold leading-tight">
-            End-to-end technology, <span className="text-gradient bg-gradient-brand bg-clip-text text-transparent">engineered to perform</span>.
+            End-to-end technology, <span className="text-[#FACC15]">engineered to perform</span>.
           </h2>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -349,7 +351,7 @@ function Showcase() {
           <div>
             <div className="text-xs uppercase tracking-[0.25em] text-accent mb-3">One stack. Total control.</div>
             <h2 className="text-3xl sm:text-5xl font-bold leading-tight mb-6">
-              Unified <span className="text-gradient bg-gradient-brand bg-clip-text text-transparent">infrastructure</span> for modern Mauritian businesses.
+              Unified <span className="text-[#FACC15]">infrastructure</span> for modern Mauritian businesses.
             </h2>
             <p className="text-muted-foreground text-lg mb-8">
               From the cable in the wall to the AI in the cloud — we design, deploy and manage every layer so your business runs faster, safer and smarter.
@@ -401,7 +403,7 @@ function WhyUs() {
             <div>
               <div className="text-xs uppercase tracking-[0.25em] text-accent mb-3">Why Cyber Solution</div>
               <h2 className="text-3xl sm:text-5xl font-bold leading-tight mb-5">
-                Built on <span className="text-gradient bg-gradient-brand bg-clip-text text-transparent">trust</span>, measured in performance.
+                Built on <span className="text-[#FACC15]">trust</span>, measured in performance.
               </h2>
               <p className="text-muted-foreground text-lg">
                 We blend engineering precision with deep local expertise to deliver technology that simply works — every time.
@@ -410,7 +412,7 @@ function WhyUs() {
             <div className="grid grid-cols-2 gap-4">
               {stats.map(s => (
                 <div key={s.v} className="glass rounded-2xl p-6 text-center hover:shadow-cyan transition-shadow">
-                  <div className="text-3xl sm:text-4xl font-bold text-gradient bg-gradient-brand bg-clip-text text-transparent">{s.k}</div>
+                  <div className="text-3xl sm:text-4xl font-bold text-[#FACC15]">{s.k}</div>
                   <div className="text-xs sm:text-sm text-muted-foreground mt-1">{s.v}</div>
                 </div>
               ))}
@@ -432,7 +434,7 @@ function CTA() {
           <Zap className="size-3.5" /> Let's build what's next
         </div>
         <h2 className="text-4xl sm:text-6xl font-bold leading-tight mb-6">
-          Ready to <span className="text-gradient bg-gradient-brand bg-clip-text text-transparent">power up</span> your business?
+          Ready to <span className="text-[#FACC15]">power up</span> your business?
         </h2>
         <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-10">
           Talk to our team about your networking, security, cloud or e-commerce project. We'll respond within one business day.
@@ -456,11 +458,11 @@ function CTA() {
 
         <div className="mt-16 grid sm:grid-cols-3 gap-4 text-left">
           {[
-            { i: Phone, t: "Call us", v: "Mauritius support line" },
-            { i: Mail,  t: "Email",   v: "Project enquiries" },
-            { i: MapPin,t: "Visit",   v: "Based in Mauritius" },
-          ].map(({ i: Icon, t, v }) => (
-            <div key={t} className="glass rounded-2xl p-5 flex items-center gap-4">
+            { i: Phone, t: "Call us", v: "+230 5969 1999", href: "tel:+23059691999" },
+            { i: Mail,  t: "Email",   v: "info@cybersolutiononline.com", href: "mailto:info@cybersolutiononline.com" },
+            { i: MapPin,t: "Visit",   v: "Based in Mauritius", href: "https://www.cybersolutiononline.com/contact-us/" },
+          ].map(({ i: Icon, t, v, href }) => (
+            <a key={t} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noreferrer" className="glass rounded-2xl p-5 flex items-center gap-4 hover:bg-white/[0.06] transition">
               <div className="size-11 rounded-xl glass-strong grid place-items-center shrink-0">
                 <Icon className="size-5 text-accent" />
               </div>
@@ -468,7 +470,7 @@ function CTA() {
                 <div className="text-sm font-semibold">{t}</div>
                 <div className="text-xs text-muted-foreground truncate">{v}</div>
               </div>
-            </div>
+            </a>
           ))}
         </div>
       </div>
@@ -481,13 +483,15 @@ function Footer() {
   return (
     <footer className="relative border-t border-border/50 py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div className="flex items-center gap-2">
-          <div className="size-7 rounded-lg bg-gradient-brand grid place-items-center">
-            <ShieldCheck className="size-4 text-[color:var(--cyber-deep)]" />
-          </div>
-          <span className="font-display font-semibold text-sm">Cyber Solution Online</span>
+        <div className="flex items-center gap-3">
+          <img src={csLogo.url} alt="Cybersolutiononline Eshop Ltd" width={40} height={40} className="h-8 w-auto rounded bg-white/95 p-0.5" />
+          <span className="font-display font-semibold text-sm">Cybersolutiononline Eshop Ltd</span>
         </div>
-        <p className="text-xs text-muted-foreground">© {new Date().getFullYear()} Cyber Solution Online. Powering Mauritius.</p>
+        <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 text-xs text-muted-foreground">
+          <a href="tel:+23059691999" className="hover:text-accent transition">+230 5969 1999</a>
+          <a href="mailto:info@cybersolutiononline.com" className="hover:text-accent transition">info@cybersolutiononline.com</a>
+          <span>© {new Date().getFullYear()} Cybersolutiononline Eshop Ltd</span>
+        </div>
       </div>
     </footer>
   );
