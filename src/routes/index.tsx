@@ -180,7 +180,7 @@ function Hero() {
             className="text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] mb-6"
             style={{ transform: `translate3d(0, ${y * -0.05}px, 0)` }}
           >
-            <span className="text-gradient animate-gradient-shift bg-gradient-brand bg-clip-text text-transparent">
+            <span className="text-[#FACC15] drop-shadow-[0_2px_12px_rgba(250,204,21,0.35)]">
               Powering the Future
             </span>
             <br />
@@ -275,7 +275,7 @@ function Services() {
         <div className="max-w-2xl mb-16">
           <div className="text-xs uppercase tracking-[0.25em] text-accent mb-3">What we deliver</div>
           <h2 className="text-3xl sm:text-5xl font-bold leading-tight">
-            End-to-end technology, <span className="text-gradient bg-gradient-brand bg-clip-text text-transparent">engineered to perform</span>.
+            End-to-end technology, <span className="text-[#FACC15]">engineered to perform</span>.
           </h2>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -351,7 +351,7 @@ function Showcase() {
           <div>
             <div className="text-xs uppercase tracking-[0.25em] text-accent mb-3">One stack. Total control.</div>
             <h2 className="text-3xl sm:text-5xl font-bold leading-tight mb-6">
-              Unified <span className="text-gradient bg-gradient-brand bg-clip-text text-transparent">infrastructure</span> for modern Mauritian businesses.
+              Unified <span className="text-[#FACC15]">infrastructure</span> for modern Mauritian businesses.
             </h2>
             <p className="text-muted-foreground text-lg mb-8">
               From the cable in the wall to the AI in the cloud — we design, deploy and manage every layer so your business runs faster, safer and smarter.
@@ -403,7 +403,7 @@ function WhyUs() {
             <div>
               <div className="text-xs uppercase tracking-[0.25em] text-accent mb-3">Why Cyber Solution</div>
               <h2 className="text-3xl sm:text-5xl font-bold leading-tight mb-5">
-                Built on <span className="text-gradient bg-gradient-brand bg-clip-text text-transparent">trust</span>, measured in performance.
+                Built on <span className="text-[#FACC15]">trust</span>, measured in performance.
               </h2>
               <p className="text-muted-foreground text-lg">
                 We blend engineering precision with deep local expertise to deliver technology that simply works — every time.
@@ -412,7 +412,7 @@ function WhyUs() {
             <div className="grid grid-cols-2 gap-4">
               {stats.map(s => (
                 <div key={s.v} className="glass rounded-2xl p-6 text-center hover:shadow-cyan transition-shadow">
-                  <div className="text-3xl sm:text-4xl font-bold text-gradient bg-gradient-brand bg-clip-text text-transparent">{s.k}</div>
+                  <div className="text-3xl sm:text-4xl font-bold text-[#FACC15]">{s.k}</div>
                   <div className="text-xs sm:text-sm text-muted-foreground mt-1">{s.v}</div>
                 </div>
               ))}
@@ -434,7 +434,7 @@ function CTA() {
           <Zap className="size-3.5" /> Let's build what's next
         </div>
         <h2 className="text-4xl sm:text-6xl font-bold leading-tight mb-6">
-          Ready to <span className="text-gradient bg-gradient-brand bg-clip-text text-transparent">power up</span> your business?
+          Ready to <span className="text-[#FACC15]">power up</span> your business?
         </h2>
         <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-10">
           Talk to our team about your networking, security, cloud or e-commerce project. We'll respond within one business day.
