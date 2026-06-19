@@ -9,6 +9,7 @@ import heroImg from "@/assets/hero-tech.jpg";
 import cctvImg from "@/assets/float-cctv.png";
 import routerImg from "@/assets/float-router.png";
 import cloudImg from "@/assets/float-cloud.png";
+import csLogo from "@/assets/cs-logo.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
