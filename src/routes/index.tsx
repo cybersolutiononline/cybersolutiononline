@@ -483,13 +483,15 @@ function Footer() {
   return (
     <footer className="relative border-t border-border/50 py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div className="flex items-center gap-2">
-          <div className="size-7 rounded-lg bg-gradient-brand grid place-items-center">
-            <ShieldCheck className="size-4 text-[color:var(--cyber-deep)]" />
-          </div>
-          <span className="font-display font-semibold text-sm">Cyber Solution Online</span>
+        <div className="flex items-center gap-3">
+          <img src={csLogo.url} alt="Cybersolutiononline Eshop Ltd" width={40} height={40} className="h-8 w-auto rounded bg-white/95 p-0.5" />
+          <span className="font-display font-semibold text-sm">Cybersolutiononline Eshop Ltd</span>
         </div>
-        <p className="text-xs text-muted-foreground">© {new Date().getFullYear()} Cyber Solution Online. Powering Mauritius.</p>
+        <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 text-xs text-muted-foreground">
+          <a href="tel:+23059691999" className="hover:text-accent transition">+230 5969 1999</a>
+          <a href="mailto:info@cybersolutiononline.com" className="hover:text-accent transition">info@cybersolutiononline.com</a>
+          <span>© {new Date().getFullYear()} Cybersolutiononline Eshop Ltd</span>
+        </div>
       </div>
     </footer>
   );
