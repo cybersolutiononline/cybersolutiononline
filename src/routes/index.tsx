@@ -108,15 +108,16 @@ function Nav() {
     <header className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${scrolled ? "py-3" : "py-5"}`}>
       <div className={`mx-auto max-w-7xl px-4 sm:px-6 transition-all duration-500 ${scrolled ? "" : ""}`}>
         <div className={`flex items-center justify-between rounded-2xl px-4 sm:px-6 py-3 transition-all duration-500 ${scrolled ? "glass-strong shadow-card" : "glass"}`}>
-          <a href="#top" className="flex items-center gap-2 group">
-            <div className="relative">
-              <div className="size-9 rounded-xl bg-gradient-brand grid place-items-center shadow-cyan">
-                <ShieldCheck className="size-5 text-[color:var(--cyber-deep)]" strokeWidth={2.5} />
-              </div>
-            </div>
+          <a href="#top" className="flex items-center gap-3 group">
+            <img
+              src={csLogo.url}
+              alt="Cybersolutiononline Eshop Ltd logo"
+              width={48} height={48}
+              className="h-10 w-auto rounded-md bg-white/95 p-1 shadow-cyan"
+            />
             <div className="leading-tight">
-              <div className="font-display font-bold text-sm sm:text-base">Cyber Solution</div>
-              <div className="text-[10px] uppercase tracking-[0.18em] text-accent">Online</div>
+              <div className="font-display font-bold text-sm sm:text-base">Cybersolutiononline Eshop Ltd</div>
+              <div className="text-[10px] uppercase tracking-[0.18em] text-accent">The power of innovation</div>
             </div>
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
