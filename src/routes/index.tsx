@@ -6,6 +6,7 @@ import {
   Wifi, Lock, Server, Zap,
 } from "lucide-react";
 import heroImg from "@/assets/hero-tech.jpg";
+import showcaseImg from "@/assets/showcase-network.jpg.asset.json";
 import cctvImg from "@/assets/float-cctv.png";
 import routerImg from "@/assets/float-router.png";
 import cloudImg from "@/assets/float-cloud.png";
