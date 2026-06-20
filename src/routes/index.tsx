@@ -318,10 +318,10 @@ function Showcase() {
           <div className="relative" style={{ transform: `translate3d(0, ${y * -0.04}px, 0)` }}>
             <div className="relative glass-strong rounded-3xl p-3 shadow-glow">
               <img
-                src={heroImg}
+                src={showcaseImg.url}
                 alt="Cyber Solution unified technology stack"
                 loading="lazy"
-                width={1920} height={1280}
+                width={1920} height={1080}
                 className="rounded-2xl w-full h-auto"
               />
               {/* scanning line */}
