@@ -390,8 +390,8 @@ function Showcase() {
 /* -------- Why us / stats -------- */
 function WhyUs() {
   const stats = [
-    { k: "15+", v: "Years of expertise" },
-    { k: "1,200+", v: "Projects delivered" },
+    { k: "8+", v: "Years of expertise" },
+    { k: "200+", v: "Projects delivered" },
     { k: "98%", v: "Client retention" },
     { k: "24/7", v: "Support coverage" },
   ];
