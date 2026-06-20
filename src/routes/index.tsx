@@ -189,8 +189,11 @@ function Hero() {
             <span className="text-foreground">of Business Technology</span>
           </h1>
 
-          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
-            Networking, Security, Cloud Solutions, E-Commerce and Smart Business Technologies for Mauritius.
+          <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-2xl mx-auto mb-3">
+            Networking, Security, Cloud Solutions, E-Commerce and Smart Business Technologies for Mauritius and Overseas Market.
+          </p>
+          <p className="text-lg sm:text-xl lg:text-2xl font-semibold text-[#FACC15] max-w-2xl mx-auto mb-10 drop-shadow-[0_2px_12px_rgba(250,204,21,0.35)]">
+            Business Technologies for Mauritius and Overseas Market
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
