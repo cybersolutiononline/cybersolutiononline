@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import {
   ShieldCheck, Network, Cloud, ShoppingBag, Cpu, Camera,
@@ -261,7 +261,7 @@ function TrustBar() {
 
 /* -------- Services -------- */
 const services = [
-  { icon: Network, title: "Networking", desc: "Enterprise-grade LAN, Wi-Fi 6/7 and structured cabling engineered for speed and uptime." },
+  { icon: Network, title: "Networking", desc: "Enterprise-grade LAN, Wi-Fi 6/7 and structured cabling engineered for speed and uptime.", href: "/networking" as const },
   { icon: Camera, title: "CCTV & Security", desc: "IP camera systems, access control and 24/7 monitoring with intelligent analytics." },
   { icon: Cloud, title: "Cloud Solutions", desc: "Migrations, hybrid cloud, backups and disaster recovery built for resilience." },
   { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics." },
@@ -281,23 +281,31 @@ function Services() {
           </h2>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {services.map((s, i) => (
-            <div
-              key={s.title}
-              className="group relative glass rounded-2xl p-7 hover:bg-white/[0.06] transition-all duration-500 hover:-translate-y-1 overflow-hidden"
-              style={{ animationDelay: `${i * 60}ms` }}
-            >
-              <div className="absolute -inset-px rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity bg-gradient-brand blur-xl -z-10" />
-              <div className="size-12 rounded-xl glass-strong grid place-items-center mb-5 group-hover:shadow-cyan transition-all">
-                <s.icon className="size-6 text-accent" />
+          {services.map((s, i) => {
+            const inner = (
+              <>
+                <div className="absolute -inset-px rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity bg-gradient-brand blur-xl -z-10" />
+                <div className="size-12 rounded-xl glass-strong grid place-items-center mb-5 group-hover:shadow-cyan transition-all">
+                  <s.icon className="size-6 text-accent" />
+                </div>
+                <h3 className="text-xl font-semibold mb-2">{s.title}</h3>
+                <p className="text-muted-foreground text-sm leading-relaxed">{s.desc}</p>
+                <div className="mt-5 inline-flex items-center gap-1.5 text-xs text-accent/90 group-hover:gap-2.5 transition-all">
+                  Learn more <ArrowRight className="size-3.5" />
+                </div>
+              </>
+            );
+            const className = "group relative glass rounded-2xl p-7 hover:bg-white/[0.06] transition-all duration-500 hover:-translate-y-1 overflow-hidden block";
+            return s.href ? (
+              <Link key={s.title} to={s.href} className={className} style={{ animationDelay: `${i * 60}ms` }}>
+                {inner}
+              </Link>
+            ) : (
+              <div key={s.title} className={className} style={{ animationDelay: `${i * 60}ms` }}>
+                {inner}
               </div>
-              <h3 className="text-xl font-semibold mb-2">{s.title}</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">{s.desc}</p>
-              <div className="mt-5 inline-flex items-center gap-1.5 text-xs text-accent/90 group-hover:gap-2.5 transition-all">
-                Learn more <ArrowRight className="size-3.5" />
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>
