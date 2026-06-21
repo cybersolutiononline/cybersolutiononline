@@ -261,7 +261,7 @@ function TrustBar() {
 
 /* -------- Services -------- */
 const services = [
-  { icon: Network, title: "Networking", desc: "Enterprise-grade LAN, Wi-Fi 6/7 and structured cabling engineered for speed and uptime." },
+  { icon: Network, title: "Networking", desc: "Enterprise-grade LAN, Wi-Fi 6/7 and structured cabling engineered for speed and uptime.", href: "/networking" as const },
   { icon: Camera, title: "CCTV & Security", desc: "IP camera systems, access control and 24/7 monitoring with intelligent analytics." },
   { icon: Cloud, title: "Cloud Solutions", desc: "Migrations, hybrid cloud, backups and disaster recovery built for resilience." },
   { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics." },
