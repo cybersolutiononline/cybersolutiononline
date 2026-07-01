@@ -11,10 +11,14 @@ import csLogo from "@/assets/cs-logo.jpg.asset.json";
 export const Route = createFileRoute("/networking")({
   head: () => ({
     meta: [
-      { title: "Business Networking Solutions in Mauritius — Cyber Solution Online" },
-      { name: "description", content: "Enterprise networking for Mauritian businesses: high-density Wi-Fi (Ubiquiti, Cisco, Aruba), structured cabling, switching, routing, firewalls, VPN, SD-WAN and 24/7 monitoring." },
-      { property: "og:title", content: "Business Networking Solutions — Cyber Solution Online" },
-      { property: "og:description", content: "High-density Wi-Fi, core infrastructure, network security and proactive monitoring engineered for uptime." },
+      { title: "Networking Solutions in Mauritius — Cyber Solution" },
+      { name: "description", content: "Enterprise Wi-Fi, structured cabling, switching, firewalls and 24/7 monitoring for Mauritian businesses." },
+      { property: "og:title", content: "Networking Solutions in Mauritius — Cyber Solution" },
+      { property: "og:description", content: "Enterprise Wi-Fi, structured cabling, switching, firewalls and 24/7 monitoring for Mauritian businesses." },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://cybersolutiononline.lovable.app/networking" },
+    ],
+    links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/networking" }],
       { property: "og:image", content: showcaseImg.url },
       { property: "og:type", content: "website" },
     ],

@@ -12,10 +12,14 @@ import csLogo from "@/assets/cs-logo.jpg.asset.json";
 export const Route = createFileRoute("/cctv")({
   head: () => ({
     meta: [
-      { title: "CCTV & Security Solutions in Mauritius — Cyber Solution Online" },
-      { name: "description", content: "Intelligent security for Mauritian businesses: IP CCTV, NVRs, access control, biometrics, alarms and retail loss prevention powered by Hikvision, Dahua and ZK Teco." },
-      { property: "og:title", content: "Intelligent Security Solutions — Cyber Solution Online" },
-      { property: "og:description", content: "End-to-end surveillance, access control and loss prevention. Powered by global leaders." },
+      { title: "CCTV & Security Solutions in Mauritius — Cyber Solution" },
+      { name: "description", content: "IP CCTV, access control, biometrics and alarms for Mauritian businesses — Hikvision, Dahua and ZK Teco." },
+      { property: "og:title", content: "CCTV & Security Solutions in Mauritius — Cyber Solution" },
+      { property: "og:description", content: "IP CCTV, access control, biometrics and alarms for Mauritian businesses — Hikvision, Dahua and ZK Teco." },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://cybersolutiononline.lovable.app/cctv" },
+    ],
+    links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/cctv" }],
       { property: "og:image", content: showcaseImg },
       { property: "og:type", content: "website" },
     ],

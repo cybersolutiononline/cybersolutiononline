@@ -15,12 +15,14 @@ import csLogo from "@/assets/cs-logo.jpg.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Cyber Solution Online — Powering the Future of Business Technology" },
-      { name: "description", content: "Networking, security, cloud solutions, e-commerce and smart business technologies for Mauritius. Premium IT services trusted by modern businesses." },
-      { property: "og:title", content: "Cyber Solution Online — Future-Ready IT for Mauritius" },
-      { property: "og:description", content: "Networking, CCTV, cloud, e-commerce and smart business technologies built for performance and security." },
+      { title: "Cyber Solution Online — Future-Ready IT Mauritius" },
+      { name: "description", content: "Networking, CCTV, cloud, e-commerce and smart business technology for Mauritius and overseas markets." },
+      { property: "og:title", content: "Cyber Solution Online — Future-Ready IT Mauritius" },
+      { property: "og:description", content: "Networking, CCTV, cloud, e-commerce and smart business technology for Mauritius and overseas markets." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://cybersolutiononline.lovable.app/" },
     ],
+    links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/" }],
   }),
   component: Home,
 });
@@ -230,6 +232,7 @@ function Hero() {
                 src={heroImg}
                 alt="Futuristic technology environment showing CCTV, networking, cloud and smart devices"
                 width={1920} height={1280}
+                fetchPriority="high"
                 className="relative w-full h-auto rounded-2xl"
               />
               <div className="absolute inset-0 rounded-3xl pointer-events-none glow-ring" />
@@ -261,12 +264,12 @@ function TrustBar() {
 
 /* -------- Services -------- */
 const services = [
-  { icon: Network, title: "Networking", desc: "Enterprise-grade LAN, Wi-Fi 6/7 and structured cabling engineered for speed and uptime.", href: "/networking" as const },
-  { icon: Camera, title: "CCTV & Security", desc: "IP camera systems, access control and 24/7 monitoring with intelligent analytics.", href: "/cctv" as const },
-  { icon: Cloud, title: "Cloud Solutions", desc: "Migrations, hybrid cloud, backups and disaster recovery built for resilience." },
-  { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics.", href: "/ecommerce" as const },
-  { icon: Lock, title: "Cybersecurity", desc: "Threat detection, endpoint protection and security audits to keep you ahead." },
-  { icon: Cpu, title: "Smart Business Tech", desc: "AI tools, automation and IoT to power smarter, faster operations." },
+  { icon: Network, title: "Networking", desc: "Enterprise-grade LAN, Wi-Fi 6/7 and structured cabling engineered for speed and uptime.", href: "/networking" as const, cta: "Explore networking services" },
+  { icon: Camera, title: "CCTV & Security", desc: "IP camera systems, access control and 24/7 monitoring with intelligent analytics.", href: "/cctv" as const, cta: "See CCTV & security solutions" },
+  { icon: Cloud, title: "Cloud Solutions", desc: "Migrations, hybrid cloud, backups and disaster recovery built for resilience.", cta: "Discover cloud solutions" },
+  { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics.", href: "/ecommerce" as const, cta: "Explore e-commerce services" },
+  { icon: Lock, title: "Cybersecurity", desc: "Threat detection, endpoint protection and security audits to keep you ahead.", cta: "See cybersecurity services" },
+  { icon: Cpu, title: "Smart Business Tech", desc: "AI tools, automation and IoT to power smarter, faster operations.", cta: "Discover smart business tech" },
 ];
 
 function Services() {
@@ -291,7 +294,7 @@ function Services() {
                 <h3 className="text-xl font-semibold mb-2">{s.title}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">{s.desc}</p>
                 <div className="mt-5 inline-flex items-center gap-1.5 text-xs text-accent/90 group-hover:gap-2.5 transition-all">
-                  Learn more <ArrowRight className="size-3.5" />
+                  {s.cta} <ArrowRight className="size-3.5" />
                 </div>
               </>
             );
