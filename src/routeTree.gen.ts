@@ -10,12 +10,18 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as NetworkingRouteImport } from './routes/networking'
+import { Route as EcommerceRouteImport } from './routes/ecommerce'
 import { Route as CctvRouteImport } from './routes/cctv'
 import { Route as IndexRouteImport } from './routes/index'
 
 const NetworkingRoute = NetworkingRouteImport.update({
   id: '/networking',
   path: '/networking',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EcommerceRoute = EcommerceRouteImport.update({
+  id: '/ecommerce',
+  path: '/ecommerce',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CctvRoute = CctvRouteImport.update({
@@ -32,30 +38,34 @@ const IndexRoute = IndexRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cctv': typeof CctvRoute
+  '/ecommerce': typeof EcommerceRoute
   '/networking': typeof NetworkingRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cctv': typeof CctvRoute
+  '/ecommerce': typeof EcommerceRoute
   '/networking': typeof NetworkingRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/cctv': typeof CctvRoute
+  '/ecommerce': typeof EcommerceRoute
   '/networking': typeof NetworkingRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/cctv' | '/networking'
+  fullPaths: '/' | '/cctv' | '/ecommerce' | '/networking'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/cctv' | '/networking'
-  id: '__root__' | '/' | '/cctv' | '/networking'
+  to: '/' | '/cctv' | '/ecommerce' | '/networking'
+  id: '__root__' | '/' | '/cctv' | '/ecommerce' | '/networking'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CctvRoute: typeof CctvRoute
+  EcommerceRoute: typeof EcommerceRoute
   NetworkingRoute: typeof NetworkingRoute
 }
 
@@ -66,6 +76,13 @@ declare module '@tanstack/react-router' {
       path: '/networking'
       fullPath: '/networking'
       preLoaderRoute: typeof NetworkingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ecommerce': {
+      id: '/ecommerce'
+      path: '/ecommerce'
+      fullPath: '/ecommerce'
+      preLoaderRoute: typeof EcommerceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cctv': {
@@ -88,6 +105,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CctvRoute: CctvRoute,
+  EcommerceRoute: EcommerceRoute,
   NetworkingRoute: NetworkingRoute,
 }
 export const routeTree = rootRouteImport
