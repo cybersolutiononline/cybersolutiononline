@@ -17,11 +17,9 @@ export const Route = createFileRoute("/networking")({
       { property: "og:description", content: "Enterprise Wi-Fi, structured cabling, switching, firewalls and 24/7 monitoring for Mauritian businesses." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://cybersolutiononline.lovable.app/networking" },
+      { property: "og:image", content: showcaseImg.url },
     ],
     links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/networking" }],
-      { property: "og:image", content: showcaseImg.url },
-      { property: "og:type", content: "website" },
-    ],
   }),
   component: NetworkingPage,
 });
