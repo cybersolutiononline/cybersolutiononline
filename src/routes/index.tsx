@@ -264,7 +264,7 @@ const services = [
   { icon: Network, title: "Networking", desc: "Enterprise-grade LAN, Wi-Fi 6/7 and structured cabling engineered for speed and uptime.", href: "/networking" as const },
   { icon: Camera, title: "CCTV & Security", desc: "IP camera systems, access control and 24/7 monitoring with intelligent analytics.", href: "/cctv" as const },
   { icon: Cloud, title: "Cloud Solutions", desc: "Migrations, hybrid cloud, backups and disaster recovery built for resilience." },
-  { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics." },
+  { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics.", href: "/ecommerce" as const },
   { icon: Lock, title: "Cybersecurity", desc: "Threat detection, endpoint protection and security audits to keep you ahead." },
   { icon: Cpu, title: "Smart Business Tech", desc: "AI tools, automation and IoT to power smarter, faster operations." },
 ];
