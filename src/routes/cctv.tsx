@@ -18,11 +18,9 @@ export const Route = createFileRoute("/cctv")({
       { property: "og:description", content: "IP CCTV, access control, biometrics and alarms for Mauritian businesses — Hikvision, Dahua and ZK Teco." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://cybersolutiononline.lovable.app/cctv" },
+      { property: "og:image", content: showcaseImg },
     ],
     links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/cctv" }],
-      { property: "og:image", content: showcaseImg },
-      { property: "og:type", content: "website" },
-    ],
   }),
   component: CCTVPage,
 });
