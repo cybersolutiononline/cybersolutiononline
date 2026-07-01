@@ -11,13 +11,15 @@ import csLogo from "@/assets/cs-logo.jpg.asset.json";
 export const Route = createFileRoute("/ecommerce")({
   head: () => ({
     meta: [
-      { title: "E-Commerce Solutions in Mauritius — Cybersolutiononline Eshop Ltd" },
-      { name: "description", content: "High-converting online stores with secure payments, mobile-first design and end-to-end logistics for Mauritian and overseas businesses." },
-      { property: "og:title", content: "E-Commerce Excellence — Cybersolutiononline Eshop Ltd" },
-      { property: "og:description", content: "Bespoke storefronts, PCI-compliant checkout and operational integration that scales your retail footprint online." },
-      { property: "og:image", content: showcaseImg },
+      { title: "E-Commerce Solutions in Mauritius — Cyber Solution" },
+      { name: "description", content: "High-converting online stores with secure payments, mobile-first design and end-to-end logistics for Mauritian businesses." },
+      { property: "og:title", content: "E-Commerce Solutions in Mauritius — Cyber Solution" },
+      { property: "og:description", content: "High-converting online stores with secure payments, mobile-first design and end-to-end logistics for Mauritian businesses." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://cybersolutiononline.lovable.app/ecommerce" },
+      { property: "og:image", content: showcaseImg },
     ],
+    links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/ecommerce" }],
   }),
   component: EcommercePage,
 });

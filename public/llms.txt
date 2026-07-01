@@ -1,0 +1,15 @@
+# Cybersolutiononline Eshop Ltd
+
+> Cyber Solution Online is a Mauritius-based technology partner delivering networking, CCTV & security, cloud, e-commerce and smart business technology for Mauritian and overseas businesses.
+
+## Pages
+
+- [Home](/): Overview of services, solutions and why businesses choose Cyber Solution Online.
+- [Networking](/networking): Enterprise Wi-Fi, structured cabling, network security and 24/7 monitoring.
+- [CCTV & Security](/cctv): IP surveillance, access control, biometrics and retail loss prevention.
+- [E-Commerce](/ecommerce): High-converting online stores with secure payments and logistics integration.
+
+## Contact
+
+- Phone: +230 5969 1999
+- Email: info@cybersolutiononline.com
