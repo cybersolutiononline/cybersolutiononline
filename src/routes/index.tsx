@@ -268,7 +268,7 @@ const services = [
   { icon: Camera, title: "CCTV & Security", desc: "IP camera systems, access control and 24/7 monitoring with intelligent analytics.", href: "/cctv" as const, cta: "See CCTV & security solutions" },
   { icon: Cloud, title: "Cloud Solutions", desc: "Migrations, hybrid cloud, backups and disaster recovery built for resilience.", cta: "Discover cloud solutions" },
   { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics.", href: "/ecommerce" as const, cta: "Explore e-commerce services" },
-  { icon: Lock, title: "Cybersecurity", desc: "Threat detection, endpoint protection and security audits to keep you ahead.", cta: "See cybersecurity services" },
+  { icon: Lock, title: "Cybersecurity", desc: "Threat detection, endpoint protection and security audits to keep you ahead.", href: "/cybersecurity" as const, cta: "See cybersecurity services" },
   { icon: Cpu, title: "Smart Business Tech", desc: "AI tools, automation and IoT to power smarter, faster operations.", cta: "Discover smart business tech" },
 ];
 
