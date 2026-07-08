@@ -13,6 +13,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as NetworkingRouteImport } from './routes/networking'
 import { Route as EcommerceRouteImport } from './routes/ecommerce'
 import { Route as CybersecurityRouteImport } from './routes/cybersecurity'
+import { Route as CloudRouteImport } from './routes/cloud'
 import { Route as CctvRouteImport } from './routes/cctv'
 import { Route as IndexRouteImport } from './routes/index'
 
@@ -36,6 +37,11 @@ const CybersecurityRoute = CybersecurityRouteImport.update({
   path: '/cybersecurity',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CloudRoute = CloudRouteImport.update({
+  id: '/cloud',
+  path: '/cloud',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CctvRoute = CctvRouteImport.update({
   id: '/cctv',
   path: '/cctv',
@@ -50,6 +56,7 @@ const IndexRoute = IndexRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cctv': typeof CctvRoute
+  '/cloud': typeof CloudRoute
   '/cybersecurity': typeof CybersecurityRoute
   '/ecommerce': typeof EcommerceRoute
   '/networking': typeof NetworkingRoute
@@ -58,6 +65,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cctv': typeof CctvRoute
+  '/cloud': typeof CloudRoute
   '/cybersecurity': typeof CybersecurityRoute
   '/ecommerce': typeof EcommerceRoute
   '/networking': typeof NetworkingRoute
@@ -67,6 +75,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/cctv': typeof CctvRoute
+  '/cloud': typeof CloudRoute
   '/cybersecurity': typeof CybersecurityRoute
   '/ecommerce': typeof EcommerceRoute
   '/networking': typeof NetworkingRoute
@@ -77,6 +86,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/cctv'
+    | '/cloud'
     | '/cybersecurity'
     | '/ecommerce'
     | '/networking'
@@ -85,6 +95,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/cctv'
+    | '/cloud'
     | '/cybersecurity'
     | '/ecommerce'
     | '/networking'
@@ -93,6 +104,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/cctv'
+    | '/cloud'
     | '/cybersecurity'
     | '/ecommerce'
     | '/networking'
@@ -102,6 +114,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CctvRoute: typeof CctvRoute
+  CloudRoute: typeof CloudRoute
   CybersecurityRoute: typeof CybersecurityRoute
   EcommerceRoute: typeof EcommerceRoute
   NetworkingRoute: typeof NetworkingRoute
@@ -138,6 +151,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CybersecurityRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cloud': {
+      id: '/cloud'
+      path: '/cloud'
+      fullPath: '/cloud'
+      preLoaderRoute: typeof CloudRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cctv': {
       id: '/cctv'
       path: '/cctv'
@@ -158,6 +178,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CctvRoute: CctvRoute,
+  CloudRoute: CloudRoute,
   CybersecurityRoute: CybersecurityRoute,
   EcommerceRoute: EcommerceRoute,
   NetworkingRoute: NetworkingRoute,
