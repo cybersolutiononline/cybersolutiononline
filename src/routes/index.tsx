@@ -3,7 +3,9 @@ import { useEffect, useRef, useState } from "react";
 import {
   ShieldCheck, Network, Cloud, ShoppingBag, Cpu, Camera,
   ArrowRight, Sparkles, CheckCircle2, Mail, Phone, MapPin,
-  Wifi, Lock, Server, Zap,
+  Wifi, Lock, Server, Zap, Megaphone, TrendingUp, Navigation,
+  Truck, CreditCard, Receipt, Sun, Battery, Calculator, BookOpen,
+  Gamepad2,
 } from "lucide-react";
 import heroImg from "@/assets/hero-tech.jpg";
 import showcaseImg from "@/assets/showcase-network.jpg.asset.json";
@@ -270,6 +272,12 @@ const services = [
   { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics.", href: "/ecommerce" as const, cta: "Explore e-commerce services" },
   { icon: Lock, title: "Cybersecurity", desc: "Threat detection, endpoint protection and security audits to keep you ahead.", href: "/cybersecurity" as const, cta: "See cybersecurity services" },
   { icon: Cpu, title: "Smart Business Tech", desc: "AI tools, automation and IoT to power smarter, faster operations.", cta: "Discover smart business tech" },
+  { icon: Megaphone, title: "eMarketing & Digital Advertising", desc: "SEO, social ads, PPC and email campaigns that turn clicks into customers.", href: "/emarketing" as const, cta: "Explore digital marketing" },
+  { icon: Navigation, title: "GPS & Fleet Management", desc: "Real-time vehicle tracking, route optimization and driver behavior insights.", href: "/gps-fleet" as const, cta: "See fleet tracking solutions" },
+  { icon: CreditCard, title: "Point-of-Sale (POS)", desc: "Modern retail and hospitality checkout systems with payments and inventory.", href: "/pos" as const, cta: "Explore POS systems" },
+  { icon: Sun, title: "Solar Power Systems", desc: "Commercial solar panels, battery storage and energy audits for lower bills.", href: "/solar" as const, cta: "See solar solutions" },
+  { icon: Calculator, title: "Accounting Services", desc: "Bookkeeping, payroll, tax preparation and cloud accounting for businesses.", href: "/accounting" as const, cta: "Explore accounting services" },
+  { icon: Gamepad2, title: "Gaming & Esports", desc: "Custom gaming PCs, esports setups, peripherals and streaming room builds.", href: "/gaming" as const, cta: "Explore gaming setups" },
 ];
 
 function Services() {
