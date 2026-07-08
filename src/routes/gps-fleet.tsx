@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import {
-  ArrowRight, ArrowLeft, Navigation, MapPin, Truck, Route,
+  ArrowRight, ArrowLeft, Navigation, MapPin, Truck, Route as RouteIcon,
   Gauge, ShieldCheck, Activity, Fuel, Bell, CheckCircle2, Phone, Mail, Calendar, Rocket,
 } from "lucide-react";
 import showcaseImg from "@/assets/showcase-gps-fleet.jpg";
