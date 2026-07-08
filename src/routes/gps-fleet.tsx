@@ -177,7 +177,7 @@ const pillars = [
     ],
   },
   {
-    icon: Route,
+    icon: RouteIcon,
     tag: "Route Optimization",
     title: "Cut distance, fuel and delivery time",
     groups: [

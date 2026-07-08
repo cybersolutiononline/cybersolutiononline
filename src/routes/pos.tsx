@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight, ArrowLeft, CreditCard, ShoppingCart, Receipt, Store,
   QrCode, Smartphone, Utensils, CheckCircle2, Phone, Mail, Calendar, Rocket,
+  ShieldCheck,
 } from "lucide-react";
 import showcaseImg from "@/assets/showcase-pos.jpg";
 import csLogo from "@/assets/cs-logo.jpg.asset.json";
