@@ -171,9 +171,9 @@ const pillars = [
     tag: "Real-Time GPS Tracking",
     title: "Always know where your vehicles are",
     groups: [
-      { icon: Navigation, label: "Live Location", items: ["24/7 vehicle tracking", "Map-based dashboard", "Mobile app access"] },
+      { icon: RouteIcon, label: "Live Location", items: ["24/7 vehicle tracking", "Map-based dashboard", "Mobile app access"] },
       { icon: Bell, label: "Smart Alerts", items: ["Geofencing alerts", "Ignition on/off", "Unauthorized movement"] },
-      { icon: Route, label: "Trip History", items: ["Route replay", "Stop reports", "Mileage logs"] },
+      { icon: RouteIcon, label: "Trip History", items: ["Route replay", "Stop reports", "Mileage logs"] },
     ],
   },
   {
@@ -181,7 +181,7 @@ const pillars = [
     tag: "Route Optimization",
     title: "Cut distance, fuel and delivery time",
     groups: [
-      { icon: Route, label: "Smart Routing", items: ["AI-optimized routes", "Traffic-aware planning", "Multi-stop scheduling"] },
+      { icon: RouteIcon, label: "Smart Routing", items: ["AI-optimized routes", "Traffic-aware planning", "Multi-stop scheduling"] },
       { icon: Fuel, label: "Fuel Efficiency", items: ["Fuel consumption tracking", "Idle time alerts", "Cost per trip analysis"] },
       { icon: Gauge, label: "Productivity", items: ["Delivery ETAs", "Driver workload balance", "Route compliance"] },
     ],
