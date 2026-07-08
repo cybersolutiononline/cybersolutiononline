@@ -3,7 +3,9 @@ import { useEffect, useRef, useState } from "react";
 import {
   ShieldCheck, Network, Cloud, ShoppingBag, Cpu, Camera,
   ArrowRight, Sparkles, CheckCircle2, Mail, Phone, MapPin,
-  Wifi, Lock, Server, Zap,
+  Wifi, Lock, Server, Zap, Megaphone, TrendingUp, MapPin as MapPinIcon,
+  Navigation, Truck, CreditCard, Receipt, Sun, Battery,
+  Calculator, BookOpen, Gamepad2,
 } from "lucide-react";
 import heroImg from "@/assets/hero-tech.jpg";
 import showcaseImg from "@/assets/showcase-network.jpg.asset.json";
