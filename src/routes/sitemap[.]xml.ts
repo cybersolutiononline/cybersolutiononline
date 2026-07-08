@@ -19,6 +19,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/cctv", changefreq: "monthly", priority: "0.8" },
           { path: "/ecommerce", changefreq: "monthly", priority: "0.8" },
           { path: "/cybersecurity", changefreq: "monthly", priority: "0.8" },
+          { path: "/cloud", changefreq: "monthly", priority: "0.8" },
         ];
 
         const urls = entries.map((e) =>
