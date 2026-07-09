@@ -318,14 +318,10 @@ function Services() {
               </>
             );
             const className = "group relative glass rounded-2xl p-7 hover:bg-white/[0.06] transition-all duration-500 hover:-translate-y-1 overflow-hidden block";
-            return s.href ? (
+            return (
               <Link key={s.title} to={s.href} className={className} style={{ animationDelay: `${i * 60}ms` }}>
                 {inner}
               </Link>
-            ) : (
-              <div key={s.title} className={className} style={{ animationDelay: `${i * 60}ms` }}>
-                {inner}
-              </div>
             );
           })}
         </div>
