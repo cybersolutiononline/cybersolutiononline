@@ -180,6 +180,36 @@ function Hero() {
         className="hidden lg:block absolute bottom-24 left-24 w-32 animate-float opacity-90 drop-shadow-[0_0_40px_rgba(125,211,252,0.6)]"
         style={{ transform: p(-0.12) }}
       />
+      <img
+        src={shieldImg} alt="" aria-hidden width={200} height={200}
+        className="hidden lg:block absolute top-[38%] left-4 w-24 animate-float-slow opacity-80 drop-shadow-[0_0_35px_rgba(56,189,248,0.55)]"
+        style={{ transform: p(-0.22) }}
+      />
+      <img
+        src={shopImg} alt="" aria-hidden width={200} height={200}
+        className="hidden lg:block absolute top-[42%] right-6 w-28 animate-float opacity-85 drop-shadow-[0_0_35px_rgba(59,130,246,0.55)]"
+        style={{ transform: p(-0.16) }}
+      />
+      <img
+        src={gpsImg} alt="" aria-hidden width={200} height={200}
+        className="hidden md:block absolute bottom-[22%] right-10 w-24 animate-float-slow opacity-85 drop-shadow-[0_0_35px_rgba(125,211,252,0.55)]"
+        style={{ transform: p(-0.2) }}
+      />
+      <img
+        src={posImg} alt="" aria-hidden width={200} height={200}
+        className="hidden lg:block absolute bottom-[10%] right-[28%] w-24 animate-float opacity-80 drop-shadow-[0_0_35px_rgba(56,189,248,0.5)]"
+        style={{ transform: p(-0.1) }}
+      />
+      <img
+        src={solarImg} alt="" aria-hidden width={200} height={200}
+        className="hidden lg:block absolute top-24 left-[42%] w-24 animate-float-slow opacity-75 drop-shadow-[0_0_35px_rgba(250,204,21,0.45)]"
+        style={{ transform: p(-0.14) }}
+      />
+      <img
+        src={gamepadImg} alt="" aria-hidden width={200} height={200}
+        className="hidden md:block absolute bottom-24 left-[38%] w-24 animate-float opacity-80 drop-shadow-[0_0_35px_rgba(217,70,239,0.5)]"
+        style={{ transform: p(-0.24) }}
+      />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 w-full">
         <div className="max-w-4xl mx-auto text-center">
