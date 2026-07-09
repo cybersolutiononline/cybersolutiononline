@@ -254,7 +254,12 @@ function Hero() {
 
 /* -------- Marquee -------- */
 function TrustBar() {
-  const items = ["Networking", "CCTV & Security", "Cloud Infrastructure", "E-Commerce", "IT Support", "Smart Office", "Cybersecurity", "AI Solutions"];
+  const items = [
+    "Networking", "CCTV & Security", "Cloud Solutions", "E-Commerce",
+    "Cybersecurity", "Smart Business Tech", "eMarketing & Digital Ads",
+    "GPS & Fleet Management", "Point-of-Sale (POS)", "Solar Power Systems",
+    "Accounting Services", "Gaming & Esports",
+  ];
   return (
     <section className="relative py-10 border-y border-border/50 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-brand opacity-[0.04]" />
