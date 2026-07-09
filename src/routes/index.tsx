@@ -12,6 +12,12 @@ import showcaseImg from "@/assets/showcase-network.jpg.asset.json";
 import cctvImg from "@/assets/float-cctv.png";
 import routerImg from "@/assets/float-router.png";
 import cloudImg from "@/assets/float-cloud.png";
+import shieldImg from "@/assets/float-shield.png";
+import shopImg from "@/assets/float-shop.png";
+import gamepadImg from "@/assets/float-gamepad.png";
+import solarImg from "@/assets/float-solar.png";
+import posImg from "@/assets/float-pos.png";
+import gpsImg from "@/assets/float-gps.png";
 import csLogo from "@/assets/cs-logo.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
