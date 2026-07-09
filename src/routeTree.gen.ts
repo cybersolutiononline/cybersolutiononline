@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SolarRouteImport } from './routes/solar'
+import { Route as SmartBusinessRouteImport } from './routes/smart-business'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as PosRouteImport } from './routes/pos'
 import { Route as NetworkingRouteImport } from './routes/networking'
@@ -26,6 +27,11 @@ import { Route as IndexRouteImport } from './routes/index'
 const SolarRoute = SolarRouteImport.update({
   id: '/solar',
   path: '/solar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SmartBusinessRoute = SmartBusinessRouteImport.update({
+  id: '/smart-business',
+  path: '/smart-business',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -102,6 +108,7 @@ export interface FileRoutesByFullPath {
   '/networking': typeof NetworkingRoute
   '/pos': typeof PosRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
 }
 export interface FileRoutesByTo {
@@ -117,6 +124,7 @@ export interface FileRoutesByTo {
   '/networking': typeof NetworkingRoute
   '/pos': typeof PosRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
 }
 export interface FileRoutesById {
@@ -133,6 +141,7 @@ export interface FileRoutesById {
   '/networking': typeof NetworkingRoute
   '/pos': typeof PosRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
 }
 export interface FileRouteTypes {
@@ -150,6 +159,7 @@ export interface FileRouteTypes {
     | '/networking'
     | '/pos'
     | '/sitemap.xml'
+    | '/smart-business'
     | '/solar'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -165,6 +175,7 @@ export interface FileRouteTypes {
     | '/networking'
     | '/pos'
     | '/sitemap.xml'
+    | '/smart-business'
     | '/solar'
   id:
     | '__root__'
@@ -180,6 +191,7 @@ export interface FileRouteTypes {
     | '/networking'
     | '/pos'
     | '/sitemap.xml'
+    | '/smart-business'
     | '/solar'
   fileRoutesById: FileRoutesById
 }
@@ -196,6 +208,7 @@ export interface RootRouteChildren {
   NetworkingRoute: typeof NetworkingRoute
   PosRoute: typeof PosRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  SmartBusinessRoute: typeof SmartBusinessRoute
   SolarRoute: typeof SolarRoute
 }
 
@@ -206,6 +219,13 @@ declare module '@tanstack/react-router' {
       path: '/solar'
       fullPath: '/solar'
       preLoaderRoute: typeof SolarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/smart-business': {
+      id: '/smart-business'
+      path: '/smart-business'
+      fullPath: '/smart-business'
+      preLoaderRoute: typeof SmartBusinessRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -308,18 +328,9 @@ const rootRouteChildren: RootRouteChildren = {
   NetworkingRoute: NetworkingRoute,
   PosRoute: PosRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  SmartBusinessRoute: SmartBusinessRoute,
   SolarRoute: SolarRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}

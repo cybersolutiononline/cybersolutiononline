@@ -12,6 +12,12 @@ import showcaseImg from "@/assets/showcase-network.jpg.asset.json";
 import cctvImg from "@/assets/float-cctv.png";
 import routerImg from "@/assets/float-router.png";
 import cloudImg from "@/assets/float-cloud.png";
+import shieldImg from "@/assets/float-shield.png";
+import shopImg from "@/assets/float-shop.png";
+import gamepadImg from "@/assets/float-gamepad.png";
+import solarImg from "@/assets/float-solar.png";
+import posImg from "@/assets/float-pos.png";
+import gpsImg from "@/assets/float-gps.png";
 import csLogo from "@/assets/cs-logo.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -174,6 +180,36 @@ function Hero() {
         className="hidden lg:block absolute bottom-24 left-24 w-32 animate-float opacity-90 drop-shadow-[0_0_40px_rgba(125,211,252,0.6)]"
         style={{ transform: p(-0.12) }}
       />
+      <img
+        src={shieldImg} alt="" aria-hidden width={200} height={200}
+        className="hidden lg:block absolute top-[38%] left-4 w-24 animate-float-slow opacity-80 drop-shadow-[0_0_35px_rgba(56,189,248,0.55)]"
+        style={{ transform: p(-0.22) }}
+      />
+      <img
+        src={shopImg} alt="" aria-hidden width={200} height={200}
+        className="hidden lg:block absolute top-[42%] right-6 w-28 animate-float opacity-85 drop-shadow-[0_0_35px_rgba(59,130,246,0.55)]"
+        style={{ transform: p(-0.16) }}
+      />
+      <img
+        src={gpsImg} alt="" aria-hidden width={200} height={200}
+        className="hidden md:block absolute bottom-[22%] right-10 w-24 animate-float-slow opacity-85 drop-shadow-[0_0_35px_rgba(125,211,252,0.55)]"
+        style={{ transform: p(-0.2) }}
+      />
+      <img
+        src={posImg} alt="" aria-hidden width={200} height={200}
+        className="hidden lg:block absolute bottom-[10%] right-[28%] w-24 animate-float opacity-80 drop-shadow-[0_0_35px_rgba(56,189,248,0.5)]"
+        style={{ transform: p(-0.1) }}
+      />
+      <img
+        src={solarImg} alt="" aria-hidden width={200} height={200}
+        className="hidden lg:block absolute top-24 left-[42%] w-24 animate-float-slow opacity-75 drop-shadow-[0_0_35px_rgba(250,204,21,0.45)]"
+        style={{ transform: p(-0.14) }}
+      />
+      <img
+        src={gamepadImg} alt="" aria-hidden width={200} height={200}
+        className="hidden md:block absolute bottom-24 left-[38%] w-24 animate-float opacity-80 drop-shadow-[0_0_35px_rgba(217,70,239,0.5)]"
+        style={{ transform: p(-0.24) }}
+      />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 w-full">
         <div className="max-w-4xl mx-auto text-center">
@@ -248,7 +284,12 @@ function Hero() {
 
 /* -------- Marquee -------- */
 function TrustBar() {
-  const items = ["Networking", "CCTV & Security", "Cloud Infrastructure", "E-Commerce", "IT Support", "Smart Office", "Cybersecurity", "AI Solutions"];
+  const items = [
+    "Networking", "CCTV & Security", "Cloud Solutions", "E-Commerce",
+    "Cybersecurity", "Smart Business Tech", "eMarketing & Digital Ads",
+    "GPS & Fleet Management", "Point-of-Sale (POS)", "Solar Power Systems",
+    "Accounting Services", "Gaming & Esports",
+  ];
   return (
     <section className="relative py-10 border-y border-border/50 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-brand opacity-[0.04]" />
@@ -271,7 +312,7 @@ const services = [
   { icon: Cloud, title: "Cloud Solutions", desc: "Migrations, hybrid cloud, backups and disaster recovery built for resilience.", href: "/cloud" as const, cta: "Discover cloud solutions" },
   { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics.", href: "/ecommerce" as const, cta: "Explore e-commerce services" },
   { icon: Lock, title: "Cybersecurity", desc: "Threat detection, endpoint protection and security audits to keep you ahead.", href: "/cybersecurity" as const, cta: "See cybersecurity services" },
-  { icon: Cpu, title: "Smart Business Tech", desc: "AI tools, automation and IoT to power smarter, faster operations.", cta: "Discover smart business tech" },
+  { icon: Cpu, title: "Smart Business Tech", desc: "AI tools, automation and IoT to power smarter, faster operations.", href: "/smart-business" as const, cta: "Discover smart business tech" },
   { icon: Megaphone, title: "eMarketing & Digital Advertising", desc: "SEO, social ads, PPC and email campaigns that turn clicks into customers.", href: "/emarketing" as const, cta: "Explore digital marketing" },
   { icon: Navigation, title: "GPS & Fleet Management", desc: "Real-time vehicle tracking, route optimization and driver behavior insights.", href: "/gps-fleet" as const, cta: "See fleet tracking solutions" },
   { icon: CreditCard, title: "Point-of-Sale (POS)", desc: "Modern retail and hospitality checkout systems with payments and inventory.", href: "/pos" as const, cta: "Explore POS systems" },
@@ -307,14 +348,10 @@ function Services() {
               </>
             );
             const className = "group relative glass rounded-2xl p-7 hover:bg-white/[0.06] transition-all duration-500 hover:-translate-y-1 overflow-hidden block";
-            return s.href ? (
+            return (
               <Link key={s.title} to={s.href} className={className} style={{ animationDelay: `${i * 60}ms` }}>
                 {inner}
               </Link>
-            ) : (
-              <div key={s.title} className={className} style={{ animationDelay: `${i * 60}ms` }}>
-                {inner}
-              </div>
             );
           })}
         </div>
