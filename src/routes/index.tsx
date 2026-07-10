@@ -57,7 +57,8 @@ function ParticleField() {
     const canvas = ref.current; if (!canvas) return;
     const ctx = canvas.getContext("2d"); if (!ctx) return;
     let w = 0, h = 0, raf = 0;
-    const dots = Array.from({ length: 90 }, () => ({
+    const count = window.matchMedia("(max-width: 767px)").matches ? 30 : 90;
+    const dots = Array.from({ length: count }, () => ({
       x: Math.random(), y: Math.random(),
       vx: (Math.random() - 0.5) * 0.0006,
       vy: (Math.random() - 0.5) * 0.0006,
