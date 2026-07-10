@@ -5,7 +5,7 @@ import {
   ArrowRight, Sparkles, CheckCircle2, Mail, Phone, MapPin,
   Wifi, Lock, Server, Zap, Megaphone, TrendingUp, Navigation,
   Truck, CreditCard, Receipt, Sun, Battery, Calculator, BookOpen,
-  Gamepad2, Menu, X,
+  Gamepad2,
 } from "lucide-react";
 import heroImg from "@/assets/hero-tech.jpg";
 import showcaseImg from "@/assets/showcase-network.jpg.asset.json";
@@ -57,8 +57,7 @@ function ParticleField() {
     const canvas = ref.current; if (!canvas) return;
     const ctx = canvas.getContext("2d"); if (!ctx) return;
     let w = 0, h = 0, raf = 0;
-    const count = window.matchMedia("(max-width: 767px)").matches ? 30 : 90;
-    const dots = Array.from({ length: count }, () => ({
+    const dots = Array.from({ length: 90 }, () => ({
       x: Math.random(), y: Math.random(),
       vx: (Math.random() - 0.5) * 0.0006,
       vy: (Math.random() - 0.5) * 0.0006,
@@ -109,47 +108,27 @@ function ParticleField() {
 }
 
 /* -------- Nav -------- */
-const navServices = [
-  { title: "Networking", href: "/networking" as const },
-  { title: "CCTV & Security", href: "/cctv" as const },
-  { title: "Cloud Solutions", href: "/cloud" as const },
-  { title: "E-Commerce", href: "/ecommerce" as const },
-  { title: "Cybersecurity", href: "/cybersecurity" as const },
-  { title: "Smart Business Tech", href: "/smart-business" as const },
-  { title: "eMarketing & Digital Ads", href: "/emarketing" as const },
-  { title: "GPS & Fleet Management", href: "/gps-fleet" as const },
-  { title: "Point-of-Sale (POS)", href: "/pos" as const },
-  { title: "Solar Power Systems", href: "/solar" as const },
-  { title: "Accounting Services", href: "/accounting" as const },
-  { title: "Gaming & Esports", href: "/gaming" as const },
-];
-
 function Nav() {
   const [scrolled, setScrolled] = useState(false);
-  const [open, setOpen] = useState(false);
   useEffect(() => {
     const f = () => setScrolled(window.scrollY > 20);
     f(); window.addEventListener("scroll", f, { passive: true });
     return () => window.removeEventListener("scroll", f);
   }, []);
-  useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
-    return () => { document.body.style.overflow = ""; };
-  }, [open]);
   return (
-    <header className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${scrolled ? "py-2 sm:py-3" : "py-3 sm:py-5"}`}>
-      <div className="mx-auto max-w-7xl px-3 sm:px-6">
-        <div className={`flex items-center justify-between rounded-2xl px-3 sm:px-6 py-2.5 sm:py-3 transition-all duration-500 ${scrolled ? "glass-strong shadow-card" : "glass"}`}>
-          <a href="#top" className="flex items-center gap-2 sm:gap-3 group min-w-0">
+    <header className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${scrolled ? "py-3" : "py-5"}`}>
+      <div className={`mx-auto max-w-7xl px-4 sm:px-6 transition-all duration-500 ${scrolled ? "" : ""}`}>
+        <div className={`flex items-center justify-between rounded-2xl px-4 sm:px-6 py-3 transition-all duration-500 ${scrolled ? "glass-strong shadow-card" : "glass"}`}>
+          <a href="#top" className="flex items-center gap-3 group">
             <img
               src={csLogo.url}
               alt="Cybersolutiononline Eshop Ltd logo"
               width={48} height={48}
-              className="h-9 sm:h-10 w-auto rounded-md bg-white/95 p-1 shadow-cyan shrink-0"
+              className="h-10 w-auto rounded-md bg-white/95 p-1 shadow-cyan"
             />
-            <div className="leading-tight min-w-0">
-              <div className="font-display font-bold text-xs sm:text-base truncate">Cybersolutiononline Eshop Ltd</div>
-              <div className="text-[9px] sm:text-[10px] uppercase tracking-[0.18em] text-accent truncate">The power of innovation</div>
+            <div className="leading-tight">
+              <div className="font-display font-bold text-sm sm:text-base">Cybersolutiononline Eshop Ltd</div>
+              <div className="text-[10px] uppercase tracking-[0.18em] text-accent">The power of innovation</div>
             </div>
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
@@ -159,67 +138,13 @@ function Nav() {
             <a href="#why" className="hover:text-foreground transition">Why us</a>
             <a href="#contact" className="hover:text-foreground transition">Contact</a>
           </nav>
-          <div className="flex items-center gap-2">
-            <a
-              href="https://eshop.cybersolutiononline.com/"
-              target="_blank" rel="noreferrer"
-              className="hidden sm:inline-flex items-center gap-2 rounded-full bg-gradient-brand text-[color:var(--cyber-deep)] font-semibold text-sm px-4 py-2 shadow-cyan hover:shadow-glow transition-all min-h-11"
-            >
-              <ShoppingBag className="size-4" /> Shop
-            </a>
-            <button
-              type="button"
-              aria-label={open ? "Close menu" : "Open menu"}
-              aria-expanded={open}
-              onClick={() => setOpen(v => !v)}
-              className="md:hidden inline-flex items-center justify-center size-11 rounded-full glass-strong text-foreground active:scale-95 transition"
-            >
-              {open ? <X className="size-5" /> : <Menu className="size-5" />}
-            </button>
-          </div>
-        </div>
-      </div>
-
-      {/* Mobile drawer */}
-      <div
-        className={`md:hidden fixed inset-0 top-0 z-40 transition-opacity duration-300 ${open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}`}
-        aria-hidden={!open}
-      >
-        <div className="absolute inset-0 bg-background/80 backdrop-blur-xl" onClick={() => setOpen(false)} />
-        <div className={`absolute inset-x-3 top-20 rounded-3xl glass-strong shadow-glow p-4 max-h-[calc(100dvh-6rem)] overflow-y-auto transition-transform duration-300 ${open ? "translate-y-0" : "-translate-y-4"}`}>
-          <div className="text-[10px] uppercase tracking-[0.25em] text-accent px-2 pb-2">Services</div>
-          <ul className="grid grid-cols-1 gap-1.5">
-            {navServices.map(s => (
-              <li key={s.href}>
-                <Link
-                  to={s.href}
-                  onClick={() => setOpen(false)}
-                  className="flex items-center justify-between rounded-xl px-4 py-3 min-h-12 text-sm font-medium bg-white/[0.03] hover:bg-white/[0.08] active:bg-white/[0.12] transition"
-                >
-                  <span>{s.title}</span>
-                  <ArrowRight className="size-4 text-accent" />
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <div className="grid grid-cols-2 gap-2 mt-4">
-            <a
-              href="https://eshop.cybersolutiononline.com/"
-              target="_blank" rel="noreferrer"
-              onClick={() => setOpen(false)}
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-brand text-[color:var(--cyber-deep)] font-semibold text-sm px-4 py-3 min-h-12 shadow-cyan"
-            >
-              <ShoppingBag className="size-4" /> Shop
-            </a>
-            <a
-              href="https://www.cybersolutiononline.com/contact-us/"
-              target="_blank" rel="noreferrer"
-              onClick={() => setOpen(false)}
-              className="inline-flex items-center justify-center gap-2 rounded-full glass px-4 py-3 min-h-12 font-semibold text-sm"
-            >
-              Contact
-            </a>
-          </div>
+          <a
+            href="https://eshop.cybersolutiononline.com/"
+            target="_blank" rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-gradient-brand text-[color:var(--cyber-deep)] font-semibold text-sm px-4 py-2 shadow-cyan hover:shadow-glow transition-all"
+          >
+            <ShoppingBag className="size-4" /> Shop
+          </a>
         </div>
       </div>
     </header>
