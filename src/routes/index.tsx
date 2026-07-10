@@ -5,7 +5,7 @@ import {
   ArrowRight, Sparkles, CheckCircle2, Mail, Phone, MapPin,
   Wifi, Lock, Server, Zap, Megaphone, TrendingUp, Navigation,
   Truck, CreditCard, Receipt, Sun, Battery, Calculator, BookOpen,
-  Gamepad2,
+  Gamepad2, Menu, X,
 } from "lucide-react";
 import heroImg from "@/assets/hero-tech.jpg";
 import showcaseImg from "@/assets/showcase-network.jpg.asset.json";
