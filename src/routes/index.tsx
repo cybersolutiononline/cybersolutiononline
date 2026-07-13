@@ -154,6 +154,7 @@ function Nav() {
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
             <a href="#services" className="hover:text-foreground transition">Services</a>
+            <Link to="/products" className="hover:text-foreground transition">Products</Link>
             <a href="#showcase" className="hover:text-foreground transition">Solutions</a>
             <a href="https://www.cybersolutiononline.com/portfolio/" target="_blank" rel="noreferrer" className="hover:text-foreground transition">Portfolio</a>
             <a href="#why" className="hover:text-foreground transition">Why us</a>
