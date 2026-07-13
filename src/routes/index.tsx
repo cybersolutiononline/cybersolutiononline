@@ -204,6 +204,13 @@ function Nav() {
             ))}
           </ul>
           <div className="grid grid-cols-2 gap-2 mt-4">
+            <Link
+              to="/products"
+              onClick={() => setOpen(false)}
+              className="inline-flex items-center justify-center gap-2 rounded-full glass px-4 py-3 min-h-12 font-semibold text-sm"
+            >
+              Products
+            </Link>
             <a
               href="https://eshop.cybersolutiononline.com/"
               target="_blank" rel="noreferrer"
