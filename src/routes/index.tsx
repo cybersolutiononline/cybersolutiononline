@@ -154,6 +154,7 @@ function Nav() {
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
             <a href="#services" className="hover:text-foreground transition">Services</a>
+            <Link to="/products" className="hover:text-foreground transition">Products</Link>
             <a href="#showcase" className="hover:text-foreground transition">Solutions</a>
             <a href="https://www.cybersolutiononline.com/portfolio/" target="_blank" rel="noreferrer" className="hover:text-foreground transition">Portfolio</a>
             <a href="#why" className="hover:text-foreground transition">Why us</a>
@@ -203,6 +204,13 @@ function Nav() {
             ))}
           </ul>
           <div className="grid grid-cols-2 gap-2 mt-4">
+            <Link
+              to="/products"
+              onClick={() => setOpen(false)}
+              className="inline-flex items-center justify-center gap-2 rounded-full glass px-4 py-3 min-h-12 font-semibold text-sm"
+            >
+              Products
+            </Link>
             <a
               href="https://eshop.cybersolutiononline.com/"
               target="_blank" rel="noreferrer"
