@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as SolarRouteImport } from './routes/solar'
 import { Route as SmartBusinessRouteImport } from './routes/smart-business'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as ProductsRouteImport } from './routes/products'
 import { Route as PosRouteImport } from './routes/pos'
 import { Route as NetworkingRouteImport } from './routes/networking'
 import { Route as GpsFleetRouteImport } from './routes/gps-fleet'
@@ -37,6 +38,11 @@ const SmartBusinessRoute = SmartBusinessRouteImport.update({
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsRoute = ProductsRouteImport.update({
+  id: '/products',
+  path: '/products',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PosRoute = PosRouteImport.update({
@@ -107,6 +113,7 @@ export interface FileRoutesByFullPath {
   '/gps-fleet': typeof GpsFleetRoute
   '/networking': typeof NetworkingRoute
   '/pos': typeof PosRoute
+  '/products': typeof ProductsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
@@ -123,6 +130,7 @@ export interface FileRoutesByTo {
   '/gps-fleet': typeof GpsFleetRoute
   '/networking': typeof NetworkingRoute
   '/pos': typeof PosRoute
+  '/products': typeof ProductsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
@@ -140,6 +148,7 @@ export interface FileRoutesById {
   '/gps-fleet': typeof GpsFleetRoute
   '/networking': typeof NetworkingRoute
   '/pos': typeof PosRoute
+  '/products': typeof ProductsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
@@ -158,6 +167,7 @@ export interface FileRouteTypes {
     | '/gps-fleet'
     | '/networking'
     | '/pos'
+    | '/products'
     | '/sitemap.xml'
     | '/smart-business'
     | '/solar'
@@ -174,6 +184,7 @@ export interface FileRouteTypes {
     | '/gps-fleet'
     | '/networking'
     | '/pos'
+    | '/products'
     | '/sitemap.xml'
     | '/smart-business'
     | '/solar'
@@ -190,6 +201,7 @@ export interface FileRouteTypes {
     | '/gps-fleet'
     | '/networking'
     | '/pos'
+    | '/products'
     | '/sitemap.xml'
     | '/smart-business'
     | '/solar'
@@ -207,6 +219,7 @@ export interface RootRouteChildren {
   GpsFleetRoute: typeof GpsFleetRoute
   NetworkingRoute: typeof NetworkingRoute
   PosRoute: typeof PosRoute
+  ProductsRoute: typeof ProductsRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SmartBusinessRoute: typeof SmartBusinessRoute
   SolarRoute: typeof SolarRoute
@@ -233,6 +246,13 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products': {
+      id: '/products'
+      path: '/products'
+      fullPath: '/products'
+      preLoaderRoute: typeof ProductsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pos': {
@@ -327,6 +347,7 @@ const rootRouteChildren: RootRouteChildren = {
   GpsFleetRoute: GpsFleetRoute,
   NetworkingRoute: NetworkingRoute,
   PosRoute: PosRoute,
+  ProductsRoute: ProductsRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SmartBusinessRoute: SmartBusinessRoute,
   SolarRoute: SolarRoute,
