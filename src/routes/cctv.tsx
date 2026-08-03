@@ -18,9 +18,11 @@ export const Route = createFileRoute("/cctv")({
       { property: "og:description", content: "IP CCTV, access control, biometrics and alarms for Mauritian businesses — Hikvision, Dahua and ZK Teco." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://cybersolutiononline.lovable.app/cctv" },
-      { property: "og:image", content: showcaseImg },
+      { property: "og:image", content: `https://cybersolutiononline.lovable.app${showcaseImg}` },
+      { name: "twitter:image", content: `https://cybersolutiononline.lovable.app${showcaseImg}` },
     ],
     links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/cctv" }],
+     scripts: [{ type: "application/ld+json", children: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"CCTV & Security Systems\", \"description\": \"IP CCTV surveillance, access control, biometrics and alarm systems using Hikvision, Dahua and ZK Teco.\", \"serviceType\": \"CCTV & Security Systems\", \"areaServed\": \"Mauritius\", \"url\": \"https://cybersolutiononline.lovable.app/cctv\", \"provider\": {\"@type\": \"Organization\", \"name\": \"Cybersolutiononline Eshop Ltd\", \"url\": \"https://cybersolutiononline.lovable.app/\", \"telephone\": \"+230 5969 1999\", \"email\": \"info@cybersolutiononline.com\"}}" }],
   }),
   component: CCTVPage,
 });

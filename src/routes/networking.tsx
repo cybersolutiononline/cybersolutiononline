@@ -17,9 +17,11 @@ export const Route = createFileRoute("/networking")({
       { property: "og:description", content: "Enterprise Wi-Fi, structured cabling, switching, firewalls and 24/7 monitoring for Mauritian businesses." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://cybersolutiononline.lovable.app/networking" },
-      { property: "og:image", content: showcaseImg.url },
+      { property: "og:image", content: `https://cybersolutiononline.lovable.app${showcaseImg.url}` },
+      { name: "twitter:image", content: `https://cybersolutiononline.lovable.app${showcaseImg.url}` },
     ],
     links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/networking" }],
+     scripts: [{ type: "application/ld+json", children: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Business Networking Solutions\", \"description\": \"Enterprise Wi-Fi, structured cabling, firewalls, VPNs and proactive network monitoring for Mauritian businesses.\", \"serviceType\": \"Business Networking Solutions\", \"areaServed\": \"Mauritius\", \"url\": \"https://cybersolutiononline.lovable.app/networking\", \"provider\": {\"@type\": \"Organization\", \"name\": \"Cybersolutiononline Eshop Ltd\", \"url\": \"https://cybersolutiononline.lovable.app/\", \"telephone\": \"+230 5969 1999\", \"email\": \"info@cybersolutiononline.com\"}}" }],
   }),
   component: NetworkingPage,
 });

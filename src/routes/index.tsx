@@ -31,6 +31,35 @@ export const Route = createFileRoute("/")({
       { property: "og:url", content: "https://cybersolutiononline.lovable.app/" },
     ],
     links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://cybersolutiononline.lovable.app/#organization",
+              name: "Cybersolutiononline Eshop Ltd",
+              url: "https://cybersolutiononline.lovable.app/",
+              logo: `https://cybersolutiononline.lovable.app${csLogo.url}`,
+              telephone: "+230 5969 1999",
+              email: "info@cybersolutiononline.com",
+              areaServed: ["Mauritius", "Worldwide"],
+              description:
+                "Networking, CCTV, cloud, cybersecurity, e-commerce and smart business technology for Mauritian and overseas businesses.",
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://cybersolutiononline.lovable.app/#website",
+              url: "https://cybersolutiononline.lovable.app/",
+              name: "Cybersolutiononline Eshop Ltd",
+              publisher: { "@id": "https://cybersolutiononline.lovable.app/#organization" },
+            },
+          ],
+        }),
+      },
+    ],
   }),
   component: Home,
 });
