@@ -22,6 +22,7 @@ export const Route = createFileRoute("/cctv")({
       { name: "twitter:image", content: `https://cybersolutiononline.lovable.app${showcaseImg}` },
     ],
     links: [{ rel: "canonical", href: "https://cybersolutiononline.lovable.app/cctv" }],
+     scripts: [{ type: "application/ld+json", children: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"CCTV & Security Systems\", \"description\": \"IP CCTV surveillance, access control, biometrics and alarm systems using Hikvision, Dahua and ZK Teco.\", \"serviceType\": \"CCTV & Security Systems\", \"areaServed\": \"Mauritius\", \"url\": \"https://cybersolutiononline.lovable.app/cctv\", \"provider\": {\"@type\": \"Organization\", \"name\": \"Cybersolutiononline Eshop Ltd\", \"url\": \"https://cybersolutiononline.lovable.app/\", \"telephone\": \"+230 5969 1999\", \"email\": \"info@cybersolutiononline.com\"}}" }],
   }),
   component: CCTVPage,
 });
