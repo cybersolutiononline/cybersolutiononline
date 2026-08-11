@@ -85,7 +85,7 @@ export default function ProductRoller() {
               href={p.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group snap-start shrink-0 w-[62vw] xs:w-[46vw] sm:w-56 lg:w-60 rounded-2xl border border-white/10 bg-white/[0.04] p-3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-white/25 hover:bg-white/[0.08] hover:shadow-[0_20px_60px_-15px_rgba(56,189,248,0.35)]"
+              className="group snap-start shrink-0 w-[60vw] sm:w-56 lg:w-60 rounded-2xl border border-white/10 bg-white/[0.04] p-3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-white/25 hover:bg-white/[0.08] hover:shadow-[0_20px_60px_-15px_rgba(56,189,248,0.35)]"
             >
               <div className="aspect-square overflow-hidden rounded-xl bg-white">
                 <img
