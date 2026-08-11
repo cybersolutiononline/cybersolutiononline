@@ -123,7 +123,9 @@ function ProductsPage() {
       <Background />
       <TopBar />
       <StickyMenu />
+      <ProductRoller />
       <Hero />
+
       <Grid />
       <ManagedDetails />
       <CTA />
