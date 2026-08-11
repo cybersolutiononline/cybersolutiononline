@@ -4,6 +4,8 @@ import {
   Wifi, ShieldCheck, Cloud, Cpu, ShoppingBag, Headset,
   ArrowRight, CheckCircle2, ArrowLeft,
 } from "lucide-react";
+import ProductRoller from "@/components/ProductRoller";
+
 
 export const Route = createFileRoute("/products")({
   head: () => ({
@@ -121,7 +123,9 @@ function ProductsPage() {
       <Background />
       <TopBar />
       <StickyMenu />
+      <ProductRoller />
       <Hero />
+
       <Grid />
       <ManagedDetails />
       <CTA />
