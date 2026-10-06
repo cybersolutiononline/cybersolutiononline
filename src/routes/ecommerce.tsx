@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight, ArrowLeft, ShoppingBag, CreditCard, Truck, Layout, Smartphone,
   Search, Lock, ShieldCheck, Zap, Rocket, Globe, Package, BarChart3,
-  CheckCircle2, Phone, Mail, Calendar, Store,
+  CheckCircle2, Phone, Mail, Calendar, Store, Tag,
 } from "lucide-react";
 import showcaseImg from "@/assets/showcase-ecommerce.jpg";
 import csLogo from "@/assets/cs-logo.jpg.asset.json";
@@ -125,12 +125,18 @@ function Hero() {
           <div className="inline-flex items-center gap-2 glass neon-border px-3 py-1.5 rounded-full text-xs uppercase tracking-[0.2em] text-accent mb-6">
             <ShoppingBag className="size-3.5" /> Website & E-Commerce Excellence
           </div>
-          <h1 className="text-4xl sm:text-6xl font-bold leading-[1.05] mb-6">
+          <h1 className="text-4xl sm:text-6xl font-bold leading-[1.05] mb-4">
             Your business,{" "}
             <span className="text-[#FACC15] neon-text bg-gradient-to-r from-[#FACC15] via-[#fde68a] to-[#FACC15] bg-clip-text text-transparent animate-border-flow">
               online and always open
             </span>.
           </h1>
+          <div className="inline-flex items-center gap-2 glass neon-border px-4 py-2 rounded-full mb-6">
+            <Tag className="size-4 text-[#FACC15]" />
+            <span className="text-sm sm:text-base font-semibold">
+              Starting price as from <span className="text-[#FACC15] neon-text">Rs 5490</span>
+            </span>
+          </div>
           <p className="text-lg text-muted-foreground max-w-xl mb-8">
             We build powerful, secure and mobile-responsive e-commerce platforms tailored to the Mauritian and overseas market — engineered to turn visitors into buyers.
           </p>
