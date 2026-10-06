@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { lazy, useEffect, type ReactNode } from "react";
 
@@ -35,7 +36,9 @@ function NotFoundComponent() {
 }
 
 const ErrorComponent = lazy(async () => {
-  const ErrorComponentInner = ({ error, reset }: { error: Error; reset: () => void }) => {
+  const ErrorComponentInner = (props: ErrorComponentProps) => {
+    const { error, reset } = props;
+    return (
   console.error(error);
   const router = useRouter();
   useEffect(() => {
