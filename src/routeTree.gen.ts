@@ -9,85 +9,25 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as AccountingRouteImport } from './routes/accounting'
-import { Route as CctvRouteImport } from './routes/cctv'
-import { Route as CloudRouteImport } from './routes/cloud'
-import { Route as CybersecurityRouteImport } from './routes/cybersecurity'
-import { Route as EcommerceRouteImport } from './routes/ecommerce'
-import { Route as EmarketingRouteImport } from './routes/emarketing'
-import { Route as GamingRouteImport } from './routes/gaming'
-import { Route as GpsFleetRouteImport } from './routes/gps-fleet'
-import { Route as NetworkingRouteImport } from './routes/networking'
-import { Route as PosRouteImport } from './routes/pos'
-import { Route as ProductsRouteImport } from './routes/products'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as SmartBusinessRouteImport } from './routes/smart-business'
 import { Route as SolarRouteImport } from './routes/solar'
+import { Route as SmartBusinessRouteImport } from './routes/smart-business'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as ProductsRouteImport } from './routes/products'
+import { Route as PosRouteImport } from './routes/pos'
+import { Route as NetworkingRouteImport } from './routes/networking'
+import { Route as GpsFleetRouteImport } from './routes/gps-fleet'
+import { Route as GamingRouteImport } from './routes/gaming'
+import { Route as EmarketingRouteImport } from './routes/emarketing'
+import { Route as EcommerceRouteImport } from './routes/ecommerce'
+import { Route as CybersecurityRouteImport } from './routes/cybersecurity'
+import { Route as CloudRouteImport } from './routes/cloud'
+import { Route as CctvRouteImport } from './routes/cctv'
+import { Route as AccountingRouteImport } from './routes/accounting'
+import { Route as IndexRouteImport } from './routes/index'
 
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AccountingRoute = AccountingRouteImport.update({
-  id: '/accounting',
-  path: '/accounting',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CctvRoute = CctvRouteImport.update({
-  id: '/cctv',
-  path: '/cctv',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CloudRoute = CloudRouteImport.update({
-  id: '/cloud',
-  path: '/cloud',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CybersecurityRoute = CybersecurityRouteImport.update({
-  id: '/cybersecurity',
-  path: '/cybersecurity',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const EcommerceRoute = EcommerceRouteImport.update({
-  id: '/ecommerce',
-  path: '/ecommerce',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const EmarketingRoute = EmarketingRouteImport.update({
-  id: '/emarketing',
-  path: '/emarketing',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GamingRoute = GamingRouteImport.update({
-  id: '/gaming',
-  path: '/gaming',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GpsFleetRoute = GpsFleetRouteImport.update({
-  id: '/gps-fleet',
-  path: '/gps-fleet',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const NetworkingRoute = NetworkingRouteImport.update({
-  id: '/networking',
-  path: '/networking',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PosRoute = PosRouteImport.update({
-  id: '/pos',
-  path: '/pos',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ProductsRoute = ProductsRouteImport.update({
-  id: '/products',
-  path: '/products',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
+const SolarRoute = SolarRouteImport.update({
+  id: '/solar',
+  path: '/solar',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SmartBusinessRoute = SmartBusinessRouteImport.update({
@@ -95,9 +35,69 @@ const SmartBusinessRoute = SmartBusinessRouteImport.update({
   path: '/smart-business',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SolarRoute = SolarRouteImport.update({
-  id: '/solar',
-  path: '/solar',
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsRoute = ProductsRouteImport.update({
+  id: '/products',
+  path: '/products',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PosRoute = PosRouteImport.update({
+  id: '/pos',
+  path: '/pos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NetworkingRoute = NetworkingRouteImport.update({
+  id: '/networking',
+  path: '/networking',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GpsFleetRoute = GpsFleetRouteImport.update({
+  id: '/gps-fleet',
+  path: '/gps-fleet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GamingRoute = GamingRouteImport.update({
+  id: '/gaming',
+  path: '/gaming',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EmarketingRoute = EmarketingRouteImport.update({
+  id: '/emarketing',
+  path: '/emarketing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EcommerceRoute = EcommerceRouteImport.update({
+  id: '/ecommerce',
+  path: '/ecommerce',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CybersecurityRoute = CybersecurityRouteImport.update({
+  id: '/cybersecurity',
+  path: '/cybersecurity',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CloudRoute = CloudRouteImport.update({
+  id: '/cloud',
+  path: '/cloud',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CctvRoute = CctvRouteImport.update({
+  id: '/cctv',
+  path: '/cctv',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccountingRoute = AccountingRouteImport.update({
+  id: '/accounting',
+  path: '/accounting',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -227,95 +227,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/accounting': {
-      id: '/accounting'
-      path: '/accounting'
-      fullPath: '/accounting'
-      preLoaderRoute: typeof AccountingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cctv': {
-      id: '/cctv'
-      path: '/cctv'
-      fullPath: '/cctv'
-      preLoaderRoute: typeof CctvRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cloud': {
-      id: '/cloud'
-      path: '/cloud'
-      fullPath: '/cloud'
-      preLoaderRoute: typeof CloudRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cybersecurity': {
-      id: '/cybersecurity'
-      path: '/cybersecurity'
-      fullPath: '/cybersecurity'
-      preLoaderRoute: typeof CybersecurityRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ecommerce': {
-      id: '/ecommerce'
-      path: '/ecommerce'
-      fullPath: '/ecommerce'
-      preLoaderRoute: typeof EcommerceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/emarketing': {
-      id: '/emarketing'
-      path: '/emarketing'
-      fullPath: '/emarketing'
-      preLoaderRoute: typeof EmarketingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/gaming': {
-      id: '/gaming'
-      path: '/gaming'
-      fullPath: '/gaming'
-      preLoaderRoute: typeof GamingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/gps-fleet': {
-      id: '/gps-fleet'
-      path: '/gps-fleet'
-      fullPath: '/gps-fleet'
-      preLoaderRoute: typeof GpsFleetRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/networking': {
-      id: '/networking'
-      path: '/networking'
-      fullPath: '/networking'
-      preLoaderRoute: typeof NetworkingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/pos': {
-      id: '/pos'
-      path: '/pos'
-      fullPath: '/pos'
-      preLoaderRoute: typeof PosRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/products': {
-      id: '/products'
-      path: '/products'
-      fullPath: '/products'
-      preLoaderRoute: typeof ProductsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
+    '/solar': {
+      id: '/solar'
+      path: '/solar'
+      fullPath: '/solar'
+      preLoaderRoute: typeof SolarRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/smart-business': {
@@ -325,11 +241,95 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SmartBusinessRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/solar': {
-      id: '/solar'
-      path: '/solar'
-      fullPath: '/solar'
-      preLoaderRoute: typeof SolarRouteImport
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products': {
+      id: '/products'
+      path: '/products'
+      fullPath: '/products'
+      preLoaderRoute: typeof ProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pos': {
+      id: '/pos'
+      path: '/pos'
+      fullPath: '/pos'
+      preLoaderRoute: typeof PosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/networking': {
+      id: '/networking'
+      path: '/networking'
+      fullPath: '/networking'
+      preLoaderRoute: typeof NetworkingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gps-fleet': {
+      id: '/gps-fleet'
+      path: '/gps-fleet'
+      fullPath: '/gps-fleet'
+      preLoaderRoute: typeof GpsFleetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gaming': {
+      id: '/gaming'
+      path: '/gaming'
+      fullPath: '/gaming'
+      preLoaderRoute: typeof GamingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/emarketing': {
+      id: '/emarketing'
+      path: '/emarketing'
+      fullPath: '/emarketing'
+      preLoaderRoute: typeof EmarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ecommerce': {
+      id: '/ecommerce'
+      path: '/ecommerce'
+      fullPath: '/ecommerce'
+      preLoaderRoute: typeof EcommerceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cybersecurity': {
+      id: '/cybersecurity'
+      path: '/cybersecurity'
+      fullPath: '/cybersecurity'
+      preLoaderRoute: typeof CybersecurityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cloud': {
+      id: '/cloud'
+      path: '/cloud'
+      fullPath: '/cloud'
+      preLoaderRoute: typeof CloudRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cctv': {
+      id: '/cctv'
+      path: '/cctv'
+      fullPath: '/cctv'
+      preLoaderRoute: typeof CctvRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/accounting': {
+      id: '/accounting'
+      path: '/accounting'
+      fullPath: '/accounting'
+      preLoaderRoute: typeof AccountingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
