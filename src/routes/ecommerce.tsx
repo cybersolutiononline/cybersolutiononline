@@ -11,10 +11,10 @@ import csLogo from "@/assets/cs-logo.jpg.asset.json";
 export const Route = createFileRoute("/ecommerce")({
   head: () => ({
     meta: [
-      { title: "E-Commerce Solutions in Mauritius — Cyber Solution" },
-      { name: "description", content: "High-converting online stores with secure payments, mobile-first design and end-to-end logistics for Mauritian businesses." },
-      { property: "og:title", content: "E-Commerce Solutions in Mauritius — Cyber Solution" },
-      { property: "og:description", content: "High-converting online stores with secure payments, mobile-first design and end-to-end logistics for Mauritian businesses." },
+      { title: "Website & E-Commerce Solutions in Mauritius — Cyber Solution" },
+      { name: "description", content: "High-converting websites and online stores with secure payments, mobile-first design and end-to-end logistics for Mauritian businesses." },
+      { property: "og:title", content: "Website & E-Commerce Solutions in Mauritius — Cyber Solution" },
+      { property: "og:description", content: "High-converting websites and online stores with secure payments, mobile-first design and end-to-end logistics for Mauritian businesses." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://cybersolutiononline.lovable.app/ecommerce" },
       { property: "og:image", content: `https://cybersolutiononline.lovable.app${showcaseImg}` },
@@ -123,7 +123,7 @@ function Hero() {
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center">
         <Reveal>
           <div className="inline-flex items-center gap-2 glass neon-border px-3 py-1.5 rounded-full text-xs uppercase tracking-[0.2em] text-accent mb-6">
-            <ShoppingBag className="size-3.5" /> E-Commerce Excellence
+            <ShoppingBag className="size-3.5" /> Website & E-Commerce Excellence
           </div>
           <h1 className="text-4xl sm:text-6xl font-bold leading-[1.05] mb-6">
             Your business,{" "}
