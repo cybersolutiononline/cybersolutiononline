@@ -200,7 +200,7 @@ function Core() {
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal>
           <div className="max-w-2xl mb-14">
-            <div className="text-xs uppercase tracking-[0.25em] text-accent mb-3">Our E-Commerce Core</div>
+            <div className="text-xs uppercase tracking-[0.25em] text-accent mb-3">Our Website & E-Commerce Core</div>
             <h2 className="text-3xl sm:text-5xl font-bold leading-tight">
               Three pillars for a{" "}
               <span className="text-[#FACC15] neon-text">winning online store</span>.
@@ -339,7 +339,7 @@ function CTA() {
             <div className="flex flex-wrap justify-center gap-3">
               <a href="https://www.cybersolutiononline.com/contact-us/" target="_blank" rel="noreferrer"
                  className="inline-flex items-center gap-2 bg-gradient-brand text-primary-foreground font-semibold px-7 py-3.5 rounded-full shadow-glow hover:scale-[1.03] transition-transform animate-border-flow">
-                <Calendar className="size-4" /> Request an E-Commerce Consultation <ArrowRight className="size-4" />
+                <Calendar className="size-4" /> Request a Website & E-Commerce Consultation <ArrowRight className="size-4" />
               </a>
               <a href="tel:+23059691999" className="inline-flex items-center gap-2 glass neon-border px-6 py-3.5 rounded-full font-medium hover:bg-white/10 transition-colors">
                 <Phone className="size-4" /> Call 5969 1999
