@@ -142,7 +142,7 @@ const navServices = [
   { title: "Networking", href: "/networking" as const },
   { title: "CCTV & Security", href: "/cctv" as const },
   { title: "Cloud Solutions", href: "/cloud" as const },
-  { title: "E-Commerce", href: "/ecommerce" as const },
+  { title: "Website & E-Commerce", href: "/ecommerce" as const },
   { title: "Cybersecurity", href: "/cybersecurity" as const },
   { title: "Smart Business Tech", href: "/smart-business" as const },
   { title: "eMarketing & Digital Ads", href: "/emarketing" as const },
@@ -342,7 +342,7 @@ function Hero() {
           </h1>
 
           <p className="text-base sm:text-lg lg:text-xl text-muted-foreground max-w-2xl mx-auto mb-3">
-            Networking, Security, Cloud Solutions, E-Commerce and Smart Business Technologies for Mauritius and Overseas Market.
+            Networking, Security, Cloud Solutions, Website & E-Commerce and Smart Business Technologies for Mauritius and Overseas Market.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
@@ -397,7 +397,7 @@ function Hero() {
 /* -------- Marquee -------- */
 function TrustBar() {
   const items = [
-    "Networking", "CCTV & Security", "Cloud Solutions", "E-Commerce",
+    "Networking", "CCTV & Security", "Cloud Solutions", "Website & E-Commerce",
     "Cybersecurity", "Smart Business Tech", "eMarketing & Digital Ads",
     "GPS & Fleet Management", "Point-of-Sale (POS)", "Solar Power Systems",
     "Accounting Services", "Gaming & Esports",
@@ -422,7 +422,7 @@ const services = [
   { icon: Network, title: "Networking", desc: "Enterprise-grade LAN, Wi-Fi 6/7 and structured cabling engineered for speed and uptime.", href: "/networking" as const, cta: "Explore networking services" },
   { icon: Camera, title: "CCTV & Security", desc: "IP camera systems, access control and 24/7 monitoring with intelligent analytics.", href: "/cctv" as const, cta: "See CCTV & security solutions" },
   { icon: Cloud, title: "Cloud Solutions", desc: "Migrations, hybrid cloud, backups and disaster recovery built for resilience.", href: "/cloud" as const, cta: "Discover cloud solutions" },
-  { icon: ShoppingBag, title: "E-Commerce", desc: "High-converting online stores with secure payments and seamless logistics.", href: "/ecommerce" as const, cta: "Explore e-commerce services" },
+  { icon: ShoppingBag, title: "Website & E-Commerce", desc: "High-converting websites and online stores with secure payments and seamless logistics.", href: "/ecommerce" as const, cta: "Explore website & e-commerce services" },
   { icon: Lock, title: "Cybersecurity", desc: "Threat detection, endpoint protection and security audits to keep you ahead.", href: "/cybersecurity" as const, cta: "See cybersecurity services" },
   { icon: Cpu, title: "Smart Business Tech", desc: "AI tools, automation and IoT to power smarter, faster operations.", href: "/smart-business" as const, cta: "Discover smart business tech" },
   { icon: Megaphone, title: "eMarketing & Digital Advertising", desc: "SEO, social ads, PPC and email campaigns that turn clicks into customers.", href: "/emarketing" as const, cta: "Explore digital marketing" },

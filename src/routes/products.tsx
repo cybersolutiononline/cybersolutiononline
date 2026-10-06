@@ -11,7 +11,7 @@ export const Route = createFileRoute("/products")({
   head: () => ({
     meta: [
       { title: "Products & Solutions — Cyber Solution" },
-      { name: "description", content: "Explore Cyber Solution's product hub: Networking, CCTV, Cloud, Smart Business Tech, E-Commerce and IT Managed Services." },
+      { name: "description", content: "Explore Cyber Solution's product hub: Networking, CCTV, Cloud, Smart Business Tech, Website & E-Commerce and IT Managed Services." },
       { property: "og:title", content: "Products & Solutions — Cyber Solution" },
       { property: "og:description", content: "Interactive product hub covering networking, security, cloud, smart business, e-commerce and IT managed services." },
       { property: "og:type", content: "website" },
@@ -77,9 +77,9 @@ const CATEGORIES: Category[] = [
   },
   {
     id: "ecommerce",
-    title: "E-Commerce & Digital",
+    title: "Website & E-Commerce",
     tagline: "Conversion-driven digital stores.",
-    description: "Conversion-driven digital storefronts with secure payment & logistics.",
+    description: "Conversion-driven websites and digital storefronts with secure payment & logistics.",
     features: ["Web design & UX", "E-marketing services", "E-commerce platform development"],
     icon: ShoppingBag,
     href: "/ecommerce",
