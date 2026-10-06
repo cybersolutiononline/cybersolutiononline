@@ -38,8 +38,7 @@ function NotFoundComponent() {
 const ErrorComponent = lazy(async () => {
   const ErrorComponentInner = (props: ErrorComponentProps) => {
     const { error, reset } = props;
-    return (
-  console.error(error);
+    console.error(error);
   const router = useRouter();
   useEffect(() => {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
