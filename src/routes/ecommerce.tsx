@@ -131,10 +131,10 @@ function Hero() {
               online and always open
             </span>.
           </h1>
-          <div className="inline-flex items-center gap-2 glass neon-border px-4 py-2 rounded-full mb-6">
-            <Tag className="size-4 text-[#FACC15]" />
-            <span className="text-sm sm:text-base font-semibold">
-              Starting price as from <span className="text-[#FACC15] neon-text">Rs 5490</span>
+          <div className="inline-flex items-center gap-3 glass neon-border px-6 py-3.5 rounded-full mb-6">
+            <Tag className="size-6 text-[#FACC15]" />
+            <span className="text-lg sm:text-2xl font-bold">
+              Starting price as from <span className="text-[#FACC15] neon-text text-2xl sm:text-3xl">Rs 5490</span>
             </span>
           </div>
           <p className="text-lg text-muted-foreground max-w-xl mb-8">
