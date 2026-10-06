@@ -34,7 +34,8 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+const ErrorComponent = lazy(async () => {
+  const ErrorComponentInner = ({ error, reset }: { error: Error; reset: () => void }) => {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
