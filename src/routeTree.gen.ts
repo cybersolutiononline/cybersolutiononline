@@ -10,7 +10,9 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as AccountingRouteImport } from './routes/accounting'
+import { Route as AuthRouteImport } from './routes/auth'
 import { Route as CctvRouteImport } from './routes/cctv'
 import { Route as CloudRouteImport } from './routes/cloud'
 import { Route as CybersecurityRouteImport } from './routes/cybersecurity'
@@ -19,20 +21,34 @@ import { Route as EmarketingRouteImport } from './routes/emarketing'
 import { Route as GamingRouteImport } from './routes/gaming'
 import { Route as GpsFleetRouteImport } from './routes/gps-fleet'
 import { Route as NetworkingRouteImport } from './routes/networking'
+import { Route as NewsRouteImport } from './routes/news'
 import { Route as PosRouteImport } from './routes/pos'
 import { Route as ProductsRouteImport } from './routes/products'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SmartBusinessRouteImport } from './routes/smart-business'
 import { Route as SolarRouteImport } from './routes/solar'
+import { Route as AuthenticatedNewsAdminRouteImport } from './routes/_authenticated/news-admin'
+import { Route as NewsIdRouteImport } from './routes/news_.$id'
+import { Route as ApiPublicRssRouteImport } from './routes/api/public/rss'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
+  id: '/_authenticated',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AccountingRoute = AccountingRouteImport.update({
   id: '/accounting',
   path: '/accounting',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CctvRoute = CctvRouteImport.update({
@@ -75,6 +91,11 @@ const NetworkingRoute = NetworkingRouteImport.update({
   path: '/networking',
   getParentRoute: () => rootRouteImport,
 } as any)
+const NewsRoute = NewsRouteImport.update({
+  id: '/news',
+  path: '/news',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PosRoute = PosRouteImport.update({
   id: '/pos',
   path: '/pos',
@@ -83,6 +104,11 @@ const PosRoute = PosRouteImport.update({
 const ProductsRoute = ProductsRouteImport.update({
   id: '/products',
   path: '/products',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -100,10 +126,26 @@ const SolarRoute = SolarRouteImport.update({
   path: '/solar',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedNewsAdminRoute = AuthenticatedNewsAdminRouteImport.update({
+  id: '/news-admin',
+  path: '/news-admin',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const NewsIdRoute = NewsIdRouteImport.update({
+  id: '/news_/$id',
+  path: '/news/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicRssRoute = ApiPublicRssRouteImport.update({
+  id: '/api/public/rss',
+  path: '/api/public/rss',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/accounting': typeof AccountingRoute
+  '/auth': typeof AuthRoute
   '/cctv': typeof CctvRoute
   '/cloud': typeof CloudRoute
   '/cybersecurity': typeof CybersecurityRoute
@@ -112,15 +154,21 @@ export interface FileRoutesByFullPath {
   '/gaming': typeof GamingRoute
   '/gps-fleet': typeof GpsFleetRoute
   '/networking': typeof NetworkingRoute
+  '/news': typeof NewsRoute
   '/pos': typeof PosRoute
   '/products': typeof ProductsRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
+  '/news-admin': typeof AuthenticatedNewsAdminRoute
+  '/news/$id': typeof NewsIdRoute
+  '/api/public/rss': typeof ApiPublicRssRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/accounting': typeof AccountingRoute
+  '/auth': typeof AuthRoute
   '/cctv': typeof CctvRoute
   '/cloud': typeof CloudRoute
   '/cybersecurity': typeof CybersecurityRoute
@@ -129,16 +177,23 @@ export interface FileRoutesByTo {
   '/gaming': typeof GamingRoute
   '/gps-fleet': typeof GpsFleetRoute
   '/networking': typeof NetworkingRoute
+  '/news': typeof NewsRoute
   '/pos': typeof PosRoute
   '/products': typeof ProductsRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
+  '/news-admin': typeof AuthenticatedNewsAdminRoute
+  '/news/$id': typeof NewsIdRoute
+  '/api/public/rss': typeof ApiPublicRssRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/accounting': typeof AccountingRoute
+  '/auth': typeof AuthRoute
   '/cctv': typeof CctvRoute
   '/cloud': typeof CloudRoute
   '/cybersecurity': typeof CybersecurityRoute
@@ -147,17 +202,23 @@ export interface FileRoutesById {
   '/gaming': typeof GamingRoute
   '/gps-fleet': typeof GpsFleetRoute
   '/networking': typeof NetworkingRoute
+  '/news': typeof NewsRoute
   '/pos': typeof PosRoute
   '/products': typeof ProductsRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/smart-business': typeof SmartBusinessRoute
   '/solar': typeof SolarRoute
+  '/_authenticated/news-admin': typeof AuthenticatedNewsAdminRoute
+  '/news_/$id': typeof NewsIdRoute
+  '/api/public/rss': typeof ApiPublicRssRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/accounting'
+    | '/auth'
     | '/cctv'
     | '/cloud'
     | '/cybersecurity'
@@ -166,15 +227,21 @@ export interface FileRouteTypes {
     | '/gaming'
     | '/gps-fleet'
     | '/networking'
+    | '/news'
     | '/pos'
     | '/products'
+    | '/reset-password'
     | '/sitemap.xml'
     | '/smart-business'
     | '/solar'
+    | '/news-admin'
+    | '/news/$id'
+    | '/api/public/rss'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/accounting'
+    | '/auth'
     | '/cctv'
     | '/cloud'
     | '/cybersecurity'
@@ -183,15 +250,22 @@ export interface FileRouteTypes {
     | '/gaming'
     | '/gps-fleet'
     | '/networking'
+    | '/news'
     | '/pos'
     | '/products'
+    | '/reset-password'
     | '/sitemap.xml'
     | '/smart-business'
     | '/solar'
+    | '/news-admin'
+    | '/news/$id'
+    | '/api/public/rss'
   id:
     | '__root__'
     | '/'
+    | '/_authenticated'
     | '/accounting'
+    | '/auth'
     | '/cctv'
     | '/cloud'
     | '/cybersecurity'
@@ -200,16 +274,23 @@ export interface FileRouteTypes {
     | '/gaming'
     | '/gps-fleet'
     | '/networking'
+    | '/news'
     | '/pos'
     | '/products'
+    | '/reset-password'
     | '/sitemap.xml'
     | '/smart-business'
     | '/solar'
+    | '/_authenticated/news-admin'
+    | '/news_/$id'
+    | '/api/public/rss'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
   AccountingRoute: typeof AccountingRoute
+  AuthRoute: typeof AuthRoute
   CctvRoute: typeof CctvRoute
   CloudRoute: typeof CloudRoute
   CybersecurityRoute: typeof CybersecurityRoute
@@ -218,11 +299,15 @@ export interface RootRouteChildren {
   GamingRoute: typeof GamingRoute
   GpsFleetRoute: typeof GpsFleetRoute
   NetworkingRoute: typeof NetworkingRoute
+  NewsRoute: typeof NewsRoute
   PosRoute: typeof PosRoute
   ProductsRoute: typeof ProductsRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SmartBusinessRoute: typeof SmartBusinessRoute
   SolarRoute: typeof SolarRoute
+  NewsIdRoute: typeof NewsIdRoute
+  ApiPublicRssRoute: typeof ApiPublicRssRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -234,11 +319,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated': {
+      id: '/_authenticated'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/accounting': {
       id: '/accounting'
       path: '/accounting'
       fullPath: '/accounting'
       preLoaderRoute: typeof AccountingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cctv': {
@@ -297,6 +396,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof NetworkingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/news': {
+      id: '/news'
+      path: '/news'
+      fullPath: '/news'
+      preLoaderRoute: typeof NewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/pos': {
       id: '/pos'
       path: '/pos'
@@ -309,6 +415,13 @@ declare module '@tanstack/react-router' {
       path: '/products'
       fullPath: '/products'
       preLoaderRoute: typeof ProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -332,12 +445,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SolarRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated/news-admin': {
+      id: '/_authenticated/news-admin'
+      path: '/news-admin'
+      fullPath: '/news-admin'
+      preLoaderRoute: typeof AuthenticatedNewsAdminRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/news_/$id': {
+      id: '/news_/$id'
+      path: '/news/$id'
+      fullPath: '/news/$id'
+      preLoaderRoute: typeof NewsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/rss': {
+      id: '/api/public/rss'
+      path: '/api/public/rss'
+      fullPath: '/api/public/rss'
+      preLoaderRoute: typeof ApiPublicRssRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
+interface AuthenticatedRouteRouteChildren {
+  AuthenticatedNewsAdminRoute: typeof AuthenticatedNewsAdminRoute
+}
+
+const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedNewsAdminRoute: AuthenticatedNewsAdminRoute,
+}
+
+const AuthenticatedRouteRouteWithChildren =
+  AuthenticatedRouteRoute._addFileChildren(AuthenticatedRouteRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
   AccountingRoute: AccountingRoute,
+  AuthRoute: AuthRoute,
   CctvRoute: CctvRoute,
   CloudRoute: CloudRoute,
   CybersecurityRoute: CybersecurityRoute,
@@ -346,11 +493,15 @@ const rootRouteChildren: RootRouteChildren = {
   GamingRoute: GamingRoute,
   GpsFleetRoute: GpsFleetRoute,
   NetworkingRoute: NetworkingRoute,
+  NewsRoute: NewsRoute,
   PosRoute: PosRoute,
   ProductsRoute: ProductsRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SmartBusinessRoute: SmartBusinessRoute,
   SolarRoute: SolarRoute,
+  NewsIdRoute: NewsIdRoute,
+  ApiPublicRssRoute: ApiPublicRssRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
