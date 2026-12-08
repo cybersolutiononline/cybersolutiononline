@@ -8,6 +8,7 @@
 - [Networking](/networking): Enterprise Wi-Fi, structured cabling, network security and 24/7 monitoring.
 - [CCTV & Security](/cctv): IP surveillance, access control, biometrics and retail loss prevention.
 - [E-Commerce](/ecommerce): High-converting online stores with secure payments and logistics integration.
+- [Privacy Policy](/privacy): What data the site collects, how it is used and stored, and who it is shared with.
 
 ## Contact
 

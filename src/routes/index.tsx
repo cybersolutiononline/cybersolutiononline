@@ -662,6 +662,7 @@ function Footer() {
         <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 text-xs text-muted-foreground">
           <a href="tel:+23059691999" className="hover:text-accent transition">+230 5969 1999</a>
           <a href="mailto:info@cybersolutiononline.com" className="hover:text-accent transition">info@cybersolutiononline.com</a>
+          <Link to="/privacy" className="hover:text-accent transition">Privacy Policy</Link>
           <span>© {new Date().getFullYear()} Cybersolutiononline Eshop Ltd</span>
         </div>
       </div>
