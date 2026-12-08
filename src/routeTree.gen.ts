@@ -23,6 +23,7 @@ import { Route as GpsFleetRouteImport } from './routes/gps-fleet'
 import { Route as NetworkingRouteImport } from './routes/networking'
 import { Route as NewsRouteImport } from './routes/news'
 import { Route as PosRouteImport } from './routes/pos'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ProductsRouteImport } from './routes/products'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -101,6 +102,11 @@ const PosRoute = PosRouteImport.update({
   path: '/pos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProductsRoute = ProductsRouteImport.update({
   id: '/products',
   path: '/products',
@@ -156,6 +162,7 @@ export interface FileRoutesByFullPath {
   '/networking': typeof NetworkingRoute
   '/news': typeof NewsRoute
   '/pos': typeof PosRoute
+  '/privacy': typeof PrivacyRoute
   '/products': typeof ProductsRoute
   '/reset-password': typeof ResetPasswordRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -179,6 +186,7 @@ export interface FileRoutesByTo {
   '/networking': typeof NetworkingRoute
   '/news': typeof NewsRoute
   '/pos': typeof PosRoute
+  '/privacy': typeof PrivacyRoute
   '/products': typeof ProductsRoute
   '/reset-password': typeof ResetPasswordRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -204,6 +212,7 @@ export interface FileRoutesById {
   '/networking': typeof NetworkingRoute
   '/news': typeof NewsRoute
   '/pos': typeof PosRoute
+  '/privacy': typeof PrivacyRoute
   '/products': typeof ProductsRoute
   '/reset-password': typeof ResetPasswordRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -229,6 +238,7 @@ export interface FileRouteTypes {
     | '/networking'
     | '/news'
     | '/pos'
+    | '/privacy'
     | '/products'
     | '/reset-password'
     | '/sitemap.xml'
@@ -252,6 +262,7 @@ export interface FileRouteTypes {
     | '/networking'
     | '/news'
     | '/pos'
+    | '/privacy'
     | '/products'
     | '/reset-password'
     | '/sitemap.xml'
@@ -276,6 +287,7 @@ export interface FileRouteTypes {
     | '/networking'
     | '/news'
     | '/pos'
+    | '/privacy'
     | '/products'
     | '/reset-password'
     | '/sitemap.xml'
@@ -301,6 +313,7 @@ export interface RootRouteChildren {
   NetworkingRoute: typeof NetworkingRoute
   NewsRoute: typeof NewsRoute
   PosRoute: typeof PosRoute
+  PrivacyRoute: typeof PrivacyRoute
   ProductsRoute: typeof ProductsRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -410,6 +423,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/products': {
       id: '/products'
       path: '/products'
@@ -495,6 +515,7 @@ const rootRouteChildren: RootRouteChildren = {
   NetworkingRoute: NetworkingRoute,
   NewsRoute: NewsRoute,
   PosRoute: PosRoute,
+  PrivacyRoute: PrivacyRoute,
   ProductsRoute: ProductsRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
